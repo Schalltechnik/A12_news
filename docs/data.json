@@ -1,12 +1,12 @@
 {
-  "generated": "28. November 2026, 10:50 UTC",
+  "generated": "29. November 2026, 10:56 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "wirtschaft": {
       "label": "Wirtschaft & Standort",
       "icon": "💼",
       "color": "#1a5c38",
-      "summary": "Die Steiermark zeigt Dynamik bei Unternehmertum und Innovation, wie der Erfolg von Elisabeth Obermann beim Elevator Pitch 2026 und die steigende Nachfrage nach Bio-Produkten bei steirischen Konsumenten demonstrieren, während gleichzeitig Herausforderungen bei der Budgetverantwortung von Landesregierung und Wien sowie Fragen zur zweckgebundenen Tourismusfinanzierung bestehen bleiben. Neben positiven Entwicklungen im Gründungssektor und bei nachhaltigen Konsumtrends deuten einzelne Betriebsschließungen und Finanzierungsdiskussionen auf strukturelle Anpassungsprozesse im steirischen Wirtschaftsraum hin.",
+      "summary": "Die steirische Wirtschaft zeigt dynamisches Wachstum mit innovativen Gründern wie Elisabeth Obermann, die beim Elevator Pitch 2026 überzeugen, sowie etablierten Unternehmen wie dem Teppichspezialisten Durmont, die ihre Umsätze steigern und neue Führungsstrukturen etablieren. Gleichzeitig prägen Megatrends wie die wachsende Nachfrage nach Bio-Produkten und der Einsatz von Künstlicher Intelligenz in der Industrie die wirtschaftliche Entwicklung der Region, während lokale Akteure wie der Wirtschaftsbund verstärkt auf nachhaltige Tourismusfinanzierung drängen.",
       "items": [
         {
           "title": "Elisabeth Obermann holt den Sieg beim „Elevator Pitch\" - wko.at",
@@ -21,16 +21,16 @@
           "date": "27. Nov 2026"
         },
         {
-          "title": "Die blaue Steiermark und das rote Wien pfeifen auf die eigenen Budgetzusagen. Hat das Folgen? - Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVjF4eHJyUmxWSXYtNWgzRzU3NGVtbV9kUjBjNzVadS1GeTBpRXg1ZkNHLVJ6QmJUdklQTGw4TE9MUTFjVkx0U3R3aVRicUR4cjFtYjJ5MkNLLW5EaWF6Z2xFcDhZbDdaX2dnN3J1SEkydzRuaER5WFNpcWFKZWxIMDZoaU12bU9lQjM2c2RLMTVGVFhMamNYQWZwNkR1YkM0My15bnJTSXM5VjUxdXBGWG5SN25kaGVqel9OeFNiTDJXcHBnbGljT242ZHNzeWdtYlVpTA?oc=5",
-          "source": "Der Standard",
-          "date": "25. Nov 2026"
+          "title": "Wirtschaftsmotor in Hartberg: Wie der Teppichspezialist Durmont seinen Umsatz steigert - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckhhd003ZWIzQlY0MEp4OG9DWFd5Q3haMTk1bjRlUnFvajFMZHVUYnFnakpDQUNoX1ZoVjgzRzV4MUk4V01fRG41akhFOXVLclc3ZjBlVF9rN1BYTFlWMTlSbHFzSW9teHpCdWh0Szc2U0dvNWM4NWFWWU9WWUJKb2lxQ0lwNEJpV2ZvQTFRX0pteXhxY2Z4aUhZLVU0Q3RSTEV6Mmp0cW1tV3doYjNGeURybzBpM29IbDRVbVhGNUg1ckZ3?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "28. Nov 2026"
         },
         {
-          "title": "Steigende Umsätze: Bio bei steirischen Konsumenten wieder höher im Kurs - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ25WaFlCWDJzUWlRVGpmOF9zcFZOVEJNM09YRjR0REtLMENOVzFXTnBjdFlpSFd5RTBPUnJUYnQ1cmZoQndGS3NmRG85Qy1feFNNeWVDRFhpaHU0T2lmZWNqV2VOeVNRNE4xSl8xMEZXaWpUN2NSWlpYS2V3LU9GQjI3ekxsZVY1VnRlQWVvZ3Y1OHluV2x5N1B1UU1WT1Q2TkpyWm5uYlhqVUpjblktZmNn?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "27. Nov 2026"
+          "title": "Johann Winkelmaier ist neuer Obmann der 8-Städte-Kooperation - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzFjRThxRlJ5bTN4X1hQZG5kQWNMY2ctazI4MFplTi1IcWZBVlZ4ZmZtaUxxeTVfYTYta2ZKeUVuNWNXbTk1djlfa1M5eGFLZzdyR2FYS0tPVG9WcDVZYUlFZGo1YzJielVqRTF2MGdCMGRGTGxFZ3lUV3pjR0hYSDYwcV9DZ2tPWDdRcFRqSjVaNVJ1UUlBaWJfdS1hN0YxenlCdUxnU1huaDg?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "28. Nov 2026"
         },
         {
           "title": "90 Sekunden voller Innovation: Elevator Pitch 2026 - wko.at",
@@ -39,10 +39,10 @@
           "date": "27. Nov 2026"
         },
         {
-          "title": "Neumarkter startet mit „mobiler Werkstatt“ in die Selbstständigkeit - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUtUS0Frb2Q2Vlg0NWlRRkZ1QnhoVnpnNFV3SWdWZVZOOTlrb0lKVXo0SGhqZTdIUXh2UXpsRFF0Y2lhUUZ2ZUczZEZVU2JSOGluUUFsbFlCS0UxaDFxYmdwQ2Jydmdid3RhSDFuMmN5ZUVIUHJhQWtVbmZBZGxNOXl1SUtlTFItUlMxUlVvbGtPa1d4NU1zN0k4RUZHdW5sN1NzRDAtV01XTHp3QkVvVE9n?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "24. Nov 2026"
+          "title": "Steigende Umsätze: Bio bei steirischen Konsumenten wieder höher im Kurs - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ25WaFlCWDJzUWlRVGpmOF9zcFZOVEJNM09YRjR0REtLMENOVzFXTnBjdFlpSFd5RTBPUnJUYnQ1cmZoQndGS3NmRG85Qy1feFNNeWVDRFhpaHU0T2lmZWNqV2VOeVNRNE4xSl8xMEZXaWpUN2NSWlpYS2V3LU9GQjI3ekxsZVY1VnRlQWVvZ3Y1OHluV2x5N1B1UU1WT1Q2TkpyWm5uYlhqVUpjblktZmNn?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "27. Nov 2026"
         },
         {
           "title": "Tourismusfinanzierung im Bezirk: Wirtschaftsbund Leoben fordert Zweckbindung für Tourismusgelder - MeinBezirk.at",
@@ -51,10 +51,10 @@
           "date": "26. Nov 2026"
         },
         {
-          "title": "In diesem berühmten Grazer Lokal ist jetzt alles aus - Wirtschaftsnachrichten Süd",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDZlellXZHhEOE5KTF9VUmp2RHc5VGZGTGdPS0R2eEdyelpFcFg3RzZSLTNFSjVKNm9IZnRmbm9OZkotVWxxblgwRl9mRlpHTzl0VHdzUDFwQzRNWTFzQ3ItU3Vkb0hhQTc0WTJOc2FKVWhfYWRPRVRZMjJoRExERHZHY0M1ZWFpVHZySnhFTmVfWXhfZmlZ?oc=5",
-          "source": "Wirtschaftsnachrichten Süd",
-          "date": "26. Nov 2026"
+          "title": "Pankl AI Day: Wie Künstliche Intelligenz die steirische Industrie verändert - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMGY4Z3FlazlDUUdQbnJvbHo2QmRtb1k0V3BNdWd3cy15SG94NVpsZVFXcHlNUjFwMk1fTTBycTF5NXkyZ1FiMmxkVXFWVGpieFp5eVc2Z0dZZk1zalhHdmtQZmFWZE5XY2hhS1ZleHZXcTg0b09RVlVUX1RPX1hCQllwbDJKdjhSUmd0QXM3Yjh4VEppYWlfMVBlVkYwV3F2Z0lWN3JzWV9mcjc0dmx5WFR2LXAxYVhEMEl0bktLYVVrb2hpandZ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "24. Nov 2026"
         }
       ]
     },
@@ -62,13 +62,19 @@
       "label": "Tourismus",
       "icon": "🏔️",
       "color": "#003399",
-      "summary": "Die Steiermark verzeichnet im Tourismus ein Rekordjahr mit 133.000 zusätzlichen Gästen und neuen Höchstwerten bei Ankünften und Nächtigungen, wobei auch der Hitzesommer zu dieser positiven Entwicklung beitrug. Parallel dazu erhöht das Land die Nächtigungsabgabe, um die Tourismusförderung und -infrastruktur weiter auszubauen.",
+      "summary": "Die Steiermark verzeichnet im Tourismus kontinuierlich neue Rekorde mit deutlich gestiegenen Ankünften und Nächtigungszahlen, wobei insbesondere der Hitzesommer zu einer verstärkten Nachfrage führte und 2026 mit 14,3 Millionen Nächtigungen ein neues Rekordjahr darstellt. Zur Finanzierung der Tourismusförderung wurde die Ortstaxe trotz Widerstands erhöht, während gleichzeitig Sicherheitsbedenken durch Datenlecks in der Tourismusbranche entstanden sind.",
       "items": [
         {
-          "title": "Höhere Nächtigungsabgabe fixiert - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0ZEt2X1ZTQnQxZ193SG1yQ1Z6SUdMaGc1M3V1YXVMREdDbXkwcTVmN1RDWUlnM2tVZHZZejhNYktmb1VWQ0pFSEZ4MnJTeFhfTGFYdQ?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "26. Nov 2026"
+          "title": "Tourismus Steiermark: Neue Rekorde bei Ankünften und Nächtigungen - Kommunikation - Land Steiermark",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYNTBtMlhqWUJjUmNHeW5lbjJrZ01oeEI1MFBERTh6N1luRm54ZHNTM3dOUGlURG1mbV9ZdkRfNWNaaV9qd1JPNm52T0RVdWtKTTBEYnp3WDYzbFhSdlB4a3YxSFpySFJVZWdKLXJrQTBpTnM2OGx2NA?oc=5",
+          "source": "Kommunikation - Land Steiermark",
+          "date": "25. Nov 2026"
+        },
+        {
+          "title": "Steiermark verzeichnet Rekordjahr im Tourismus - ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGZOTFpMWjZMR3EtYmsyZE1hZXpoT0V6MkREZEFWbVhuSkNJVmY4dVVYTjBjT0prdmhCTTVrVGdubmdFTnE4cG53S0hDamJQRGYyM29wZ3BrRkRPaTRENzlyR1oxQzF3SERkZG1VSk5lS1BVWnFWRm9NNk1BQXVDRk4wUzR5M0k3TFFxdzNVb0w3NHdwSnpUVWdLNWwtcHJ5aWRvejRYSmZFSXlxZFVjME9FOWViVkRaZUE?oc=5",
+          "source": "ORF ON",
+          "date": "25. Nov 2026"
         },
         {
           "title": "Steiermark zählt 133.000 Gäste mehr und übertrifft das Tourismus-Rekordjahr 2025 - News.at",
@@ -77,39 +83,33 @@
           "date": "26. Nov 2026"
         },
         {
+          "title": "Tourismusbranche soll profitieren: Steiermark erhöht Ortstaxe trotz Widerstand auf 4,90 Euro - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHYta2F1Zloyc3BfUnVFNEJZeEZHcHNTd2dpUVVmVGQyV3ZlZ0JjNWxST2RFV09iZUlMWHlDbzU3dS0wWUtWWUxLdmE1RDVydFh4YWdLWk9aaWxzUVd5Yjk0dnFncVFtQ2FEYjQ2S0ZwM1ZUc2h3Vk9oNE1wVENkd1lKVFRFS2RFRGRiUlNNMDJ4WmZINnd2eXgycVBsYWoyUnR1S2pSbW5WSGI0MkV6X3VnVQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "26. Nov 2026"
+        },
+        {
+          "title": "14,3 Millionen Nächtigungen: Steiermark 2026 international immer gefragter - Der Grazer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUY1SzVZd2p4ODhCaUE5dE5McmZOMnJhRld3VExwelRqWVlOWjR3RkJsbEg4eG52ak5wd1lUZGVtSUVSSzhOWmFBMENCVUFtaExsTWQya1RfR1U1TUJNTEhrX3ZLZUxKcWFJaE9CQVZGMmNYdkhzSzUtY2R0SDhpM2wxTjRHQTN0cERJS3JIMmg?oc=5",
+          "source": "Der Grazer",
+          "date": "25. Nov 2026"
+        },
+        {
           "title": "Hitzesommer brachte Tourismus in Österreich ein neues Rekordhoch - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXFtY1lwUWhLQjB0NEZfdVdVZUFiLVlXb0Q3N0FMcG90S0k4WFdldWFMTk9uRjRqaGh0RmpUWG9feElPTm1TYi0zbmV5d3YxTUsyVEV0eWdIb1FmcWsycHh6bFNYY0NEbGZ4V0JWT0Vob1RpRTlxeVZyNjBrRUdYWnUxYnRQWUQxY1VDUjQtZm1kMVJkTFJnOEJIaE05ME44VkNsTm41aVdjQ1BnaTVSWQ?oc=5",
           "source": "Kleine Zeitung",
           "date": "25. Nov 2026"
         },
         {
-          "title": "Steiermark immer beliebter: Tourismus knackt gleich zwei Rekorde - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzNDQnVqaUxtdnk2bk9xTmpYNmNFWEdHRy1rRkRsVGNIWTE0WEIzMVNSTXVfUExjTEVSbjRoYzZZRlN5bEpwbmFnck5KMl9JT1ppbUV6U2VJdVQ3M3FxZUJVQzBKYW1xRnNGMk1SU3ZFN190dUh1YUZuRERkaG5rcEZudERaUHhJOGplZzRnTUdhODFRZVg4dGJ2RTUyczBYeUEzTzZIaUlsNjBIcUE?oc=5",
-          "source": "5 Minuten",
-          "date": "25. Nov 2026"
-        },
-        {
-          "title": "Steiermark erhöht Nächtigungs-Abgaben - oe24",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZHNEQ21Fd3JueXI0Q1kzYll1blJ6VVRoYnV4R3JBSlJwMzZNN1JVRFA2SDRnNU81SGhpWXlSbXhEbkF6SkthYkFqbkN0UXVPY3RJM1I4Y0pSU3NYVHdBOXdlb21VeEZHbm5mQ0I4clZSRl9xWWc3c09rd9IBgAFBVV95cUxOTmdja1lHXzhuZmszdGlXVnVLZ0VaN0l5bk1HaGZWWUtKTk9xVjdNc1dCMUZhcUtocEw3R2tFc0FDUzQwSkl4V2hUNi1pM2NkdFpGdzRpQWd2VUlzWWw3Rm85Z2lCTzFvY3BvVXhGT0RHcXI2UWxDUDhBZnZZZHJVWg?oc=5",
-          "source": "oe24",
-          "date": "26. Nov 2026"
+          "title": "Warnung nach Datenlecks in Tourismus - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43dFNteEl4aGNJTS1nTENrTWQwOFpoT1h1alhmRXBQUTVNdU9MNUFGQmVxNDZNcWFrQS1WMmprYlZ4WURISEl1NG13aFdOVS1HbUhCVg?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "24. Nov 2026"
         },
         {
           "title": "Trotz Hitzesommer - Rekordzahlen: Urlaub in Österreich bestens gebucht - Kronen Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBMVHQtVnJDbjNQM21NeVpRLWFXeGR4eDM1U0d3NGotRTRrcFFzeDF6SEZRMmFfWkdFdldSeGdBV19fdw?oc=5",
           "source": "Kronen Zeitung",
-          "date": "25. Nov 2026"
-        },
-        {
-          "title": "Urlaubsbilanz: Mehr Gäste und Nächtigungen - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03c3BRb3R6VEhHWlNnWFJkd2hKQzJ2NFRxcmxFd2h5U1Y2WXNJTnlKekI5RTluSm83MjVDMmRnaGoybnluMW1MSm8xUGVlbXRpcm12NA?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "25. Nov 2026"
-        },
-        {
-          "title": "Tourismus Steiermark: Neue Rekorde bei Ankünften und Nächtigungen - Kommunikation - Land Steiermark",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYNTBtMlhqWUJjUmNHeW5lbjJrZ01oeEI1MFBERTh6N1luRm54ZHNTM3dOUGlURG1mbV9ZdkRfNWNaaV9qd1JPNm52T0RVdWtKTTBEYnp3WDYzbFhSdlB4a3YxSFpySFJVZWdKLXJrQTBpTnM2OGx2NA?oc=5",
-          "source": "Kommunikation - Land Steiermark",
           "date": "25. Nov 2026"
         }
       ]
@@ -118,25 +118,13 @@
       "label": "Wissenschaft & Forschung",
       "icon": "🔬",
       "color": "#c8102e",
-      "summary": "Das Land Steiermark würdigt herausragende Forschungsleistungen durch Preisverleihungen, darunter die Auszeichnung von Wissenschaftlerin Christine Moissl-Eichinger, und fördert damit innovative Projekte in Bereichen wie Asteroidenforschung und Stadtentwicklung. Steirische Forschungsinstitutionen und die TU Graz treiben durch ihre Arbeiten bedeutende Innovationen voran, die sowohl wissenschaftliche als auch praktische Lösungen für gesellschaftliche Herausforderungen bieten.",
+      "summary": "Die Steiermark zeigt sich als innovativer Forschungsstandort mit bedeutenden Auszeichnungen wie dem steirischen Forschungspreis für Christine Moissl-Eichinger und Erfolgen bei Innovationswettbewerben wie Elisabeth Obermanns Elevator-Pitch-Sieg, während gleichzeitig Forschungsprojekte zu Asteroiden-Einschlägen und praktische Infrastruktur-Innovationen wie die TOM-Toolbox und der neue Inverter-Prüfstand der FH Joanneum die wissenschaftliche Leistungsfähigkeit der Region unterstreichen. Von der Grundlagenforschung bis zur anwendungsorientierten Entwicklung prägen steirische Universitäten und Forschungseinrichtungen damit maßgeblich den technologischen und wissenschaftlichen Fortschritt.",
       "items": [
-        {
-          "title": "Forschungspreise des Landes Steiermark verliehen - Kommunikation - Land Steiermark",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSDZvYU95Ukx0Z0dMT2gzSUtGSHlDa1MtZjdxRzNob0dvQjRhYVJTdUNmWWRLUXVQbDNmS3Bhb2JQV0ZPZ0dXQlF6UjZabDJmbFZWZm10QWc2cXlzWTA3WEhTUTBxYUpzcV9MazgxR3FLcWNzUlZXZg?oc=5",
-          "source": "Kommunikation - Land Steiermark",
-          "date": "21. Nov 2026"
-        },
         {
           "title": "Wissenschaftspreise des Landes: Christine Moissl-Eichinger erhält steirischen Forschungspreis - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelJncmpWTTlOcmZMYzhzWk9QVENHcFNDLWR0WTBwX3dqVG5zZHhOTUs0TVFxT2ZxNF84UG1jcWpoQW41MlR6U29ObTh5YVZtMlRFSmlJNW52bHJsZFJha2tGaF9EV0hldTgyUEEtN19pZEJ2ZEl2eHBaR0k2bnhsdlRnWXdfZ3RocGV2Zm0tRkc4U0dtdTZodjh0Z3JudDVIbko0cHdUbTJ2NW1SZ08tZnlZQ1A3eVJvVFE?oc=5",
           "source": "MeinBezirk.at",
           "date": "23. Nov 2026"
-        },
-        {
-          "title": "Das sind die Sieger der Forschungspreise des Landes Steiermark - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemZuYS1wWENpcWxxVWtUbkZ2S2tRVVVzdWY1WnlsaTZlX0UxUFM0OERYUkxvbl92V1h6MnMxeE5rd01RTWxyb05FTWpYV3JpTk9VRkRDUFNadEEyR2lKVnY2TnlJelpSR0p0Y1FmcHBWdHJqaWZwMzFOS2hnWTlwYnBaMk83aWtwVDlOUDNneG1xNHNGOGx3Wm11S3BXeXBOZlV5Ry03eTBZWUxT?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "21. Nov 2026"
         },
         {
           "title": "Steirische Forschung untersucht Asteroiden-Einschläge - steiermark.ORF.at",
@@ -151,22 +139,34 @@
           "date": "23. Nov 2026"
         },
         {
-          "title": "„Köpfe des Jahres“: Die Nominierten aus Wirtschaft und Forschung - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFZBbXQ4S2dFWXUtRkV6V2FyMHhkcjRsdDZnZUxCd1hfN1ZwWXA3aDBCcGdIbUI5RlJpcjhyNHUwanJKWmpKUGZKa1NzeTlsRldFWi1ITFhlSWptMHRXdFdLWmxaMFItMm1FNDFNR1ItVlFvaGV3dG51bENRRGtrLWFRUi1RdktDRndrR0t2UjhOV3BoWkptX0RMWUJFSzdBOUVWczlKbkNoWE5h?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "22. Nov 2026"
-        },
-        {
-          "title": "Köpfe des Jahres: Diese Süd- und Weststeirer treiben Innovationen voran - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeExzNzlEWE1EdFNnekdfSVlLNUF3bDRKV29mOFlqQVVubnJtajNjakp5TWZhT1dxNUFOb0ZRRS10eU5sV2tjZ2lZSm9NZGs4U29uSGFWMGs0NGhROGV2NG9aOGZWQ0JSQzFWaEw3bGN0T2l3bjNiNFVoQmN6MzFFNHpIc21IYlpjb1o0ZjNEck9OUEFkS29tYkp3bUxHOUlP?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "21. Nov 2026"
-        },
-        {
           "title": "TOM-Toolbox: Steiermark und TU Graz stärken Ortskerne - austria.com",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQTFpVWMzeXJhOGF3XzlpQ1FFMlZFNm8tUHRRZXB6amMxZkpnZzh4ODRwQW1LWHRpbm5HU1BKZXEycjZ0UU1mVk5KbWo0cktnR0xtdG0tbk1ualFvX3NfMlV5a2h5YzFkRGZZYm5VMzJqZkI3MkxoQTk3dm1jektjTmN1NkNza3BWMVRNNzNWMTJZbzVrTUpLMEIxbw?oc=5",
           "source": "austria.com",
           "date": "26. Nov 2026"
+        },
+        {
+          "title": "FH Joanneum eröffnet Inverter-Prüfstand für zwei Millionen Euro in Graz - Wirtschaftszeit",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0VRV09RVDdIZ216QUhhSlU0eTBUZ05LR3doZEN3TElxeklvZVAwUzJtNFQtRC1wLWlOZk50MzdBRnNmNVMzUXdhUVBlazh4T2IwekEwb0VXZGFBRTRhejI5ekNSWDZmX2tKR2ptZHNRU29mdFhwaWxQZjlQUW5hOVY5cFRxTk9wSjhNY2YtS09ZS0FRd2lqaU5xMUlUOUJqMlo4bDdxRWVYVVZBQURIQg?oc=5",
+          "source": "Wirtschaftszeit",
+          "date": "26. Nov 2026"
+        },
+        {
+          "title": "40 Jahre AIDS Hilfe Steiermark: Erfolge, Herausforderungen und Innovationen - Land Steiermark News Portal",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KTUF5QlktREdDVWdRX3EwbUpzX0dKTE1tbGlkenJJYUZOOHZNNjhpaUNHc1RYOHUwQ0wzV2tNMWJpVmluYVdUMTNGckQ2UWVISUZBMG5kT01VejFtMmxUb0tIQnpmVmZvVTdibnZWWQ?oc=5",
+          "source": "Land Steiermark News Portal",
+          "date": "26. Nov 2026"
+        },
+        {
+          "title": "Elisabeth Obermann holt den Sieg beim „Elevator Pitch\" - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeUNzZGFabml6RzV1TFB0TVQ4NWUxZ2lTUDJHZlVNTFNLNUw5SGZXWC1yaVp1NG5DY2E3RjZMWWEyYk92QVl2TjF1YnJVUWlBRi12MTF0Qk5HcEJ5TmoySHpodm9QXzhBS0VOYlNHR0tCcHNBV1dwVVQ3QjRfWElNdmhWSGZYSTJxZUlMLVY0R1NpX1VZ?oc=5",
+          "source": "wko.at",
+          "date": "27. Nov 2026"
+        },
+        {
+          "title": "Elisabeth Obermann gewinnt mit nelowi den Elevator Pitch 2026 in Graz - Wirtschaftszeit",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmV4UWE0S01UWGozbnYwbnZpNGozakM3dTdnUW5UamxpQzYyS1FlYnktYXo5aWF3U0g4TE5iTkJGWDNDU1BFQ1p5MkVtVXYyMEpJV2VadkNaWllYc3M2RWJwb1Q5TFJrTktpcGNoNERfZkZjd3JtT0NPRGlTaVRhVTBTVnRCRUhQY2J0NUpOQlBUbkJHLUxrS3ExbDZveWdVYnpMNE5UODdtUQ?oc=5",
+          "source": "Wirtschaftszeit",
+          "date": "27. Nov 2026"
         }
       ]
     },
@@ -181,8 +181,20 @@
       "label": "Innovation & Digitalisierung",
       "icon": "💡",
       "color": "#7b4f12",
-      "summary": "Die steirische Industrie durchlebt einen tiefgreifenden Transformationsprozess, angetrieben durch künstliche Intelligenz und innovative Technologielösungen, wie sie in den Innovationslabors führender Unternehmen wie AVL entwickelt werden. Gleichzeitig signalisieren Technologiecluster wachsende Herausforderungen bei der Ressourcenausstattung und fordern verstärkte politische Unterstützung ein, um ihre Wettbewerbsfähigkeit zu sichern.",
+      "summary": "Die Steiermark setzt verstärkt auf Künstliche Intelligenz und digitale Transformation, wie innovative Projekte an der TU Graz und in der Industrie bei Unternehmen wie AVL und Pankl zeigen. Parallel dazu werden Bürger durch Vorträge und Initiativen zur Digitalisierung im Alltag sensibilisiert und über deren gesellschaftliche Auswirkungen aufgeklärt.",
       "items": [
+        {
+          "title": "Interessanter Vortrag über Digitalisierung im Alltag in Ligist - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFoydFdhWmhxSHgyNzFHbTZZZmItSjZhMzhTakNKMVFJa01ONFMwbXV0S1Q1VlM4b0tlOGJvNXNLTUNOY1Y5b1FlRk5ncHZpM21VMkFQTlA2YnhkYU1RSVdRajdRdWFyUS1FYlgtVGFqdWdyb0MyRWpXMnk2NGUwMks0QlRDWi1SR0htMzJKMVU0NTJ1R1Ewc0FCS1VzTFkzNGtQRlNlb3QxM2VhOFE?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "22. Nov 2026"
+        },
+        {
+          "title": "Daniela Grabovac in Ligist: Digitalisierungsvortrag der Antidiskriminierungsstelle - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEhJOEo4S0JXdWhVS1dqZjJ6T2hUT2FUX1psSG1LcDBiUzdiVzR2TXZRWGJ4aExuZEhuRHJ0bHZRa1dVTC1XRFJHNDNITlhSWU54ZTRCNmc2bnhDRktVM0h1cXVhZFBuRnFCU3dtTWN2ZXR2MzZoT2pwY3lWMDZyRVJFY1pQcC1US09obzVPU051UDRWNEFyNGVJQWVsTHB6T0Q4XzhMOTU2ZW9VMHc?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "25. Nov 2026"
+        },
         {
           "title": "Pankl AI Day: Wie Künstliche Intelligenz die steirische Industrie verändert - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMGY4Z3FlazlDUUdQbnJvbHo2QmRtb1k0V3BNdWd3cy15SG94NVpsZVFXcHlNUjFwMk1fTTBycTF5NXkyZ1FiMmxkVXFWVGpieFp5eVc2Z0dZZk1zalhHdmtQZmFWZE5XY2hhS1ZleHZXcTg0b09RVlVUX1RPX1hCQllwbDJKdjhSUmd0QXM3Yjh4VEppYWlfMVBlVkYwV3F2Z0lWN3JzWV9mcjc0dmx5WFR2LXAxYVhEMEl0bktLYVVrb2hpandZ?oc=5",
@@ -190,16 +202,16 @@
           "date": "24. Nov 2026"
         },
         {
+          "title": "TU Graz entwickelt KI-Programmiercoach - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vLUFZeXcxbXVXaGlTSUZwaEZlOU1xOG5wSThCTU9nMk1DSlF0Tk5FMXpkRDhUcEhIdTk1QXRiRFdOWGR0M0VrY0UwVmpvclhFaVFUTA?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "22. Nov 2026"
+        },
+        {
           "title": "AVL öffnete erstmals Tür in geheime Innovationslabors - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVZsWUJ2Mjd4VzJKT0ViYVE5SjhCYUtpalc0ZGMzVkdDb0FpRy1vVjQxenlKSnRseUkxdGdtS0NvYTVQTEJJLXRHS0x2X1FGcTRJbWg2aGRDYkxWTkwzOUh1RnRmMUxHb1Q2eTF3eDdhd0R6QzFod1FvbFdscTFSNEZQS3hIdlIyNFBDNldrVmt5aUdrRldLZk4teFVnNm9fa1NR?oc=5",
           "source": "Kleine Zeitung",
           "date": "27. Nov 2026"
-        },
-        {
-          "title": "Hanke beim Cluster: „Herr Minister, uns geht die Puste aus“ - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzFzOE5rbWNFSHRIYVhuUUN0VHMtclFTVHd6bEozRnBUV2lQeUlmV05WZWtUaGtnVEpoQnppd0Jhbk1WOEtyVEhwaHl6ak1Od3RFZHVmWm8zeldPOFVUcDFNc3UtSm1udXpWUlMzMzNpa2N2RExZcHpnN2E1WUxwb0JQdURPLTdtYmFEbzdZQVRiWlJqTHBXM0QxZFFFNzBzWHN0RFdnU3VLNFk?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "23. Nov 2026"
         }
       ]
     }
