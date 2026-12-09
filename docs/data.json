@@ -1,12 +1,12 @@
 {
-  "generated": "08. December 2026, 13:39 UTC",
+  "generated": "09. December 2026, 15:26 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "wirtschaft": {
       "label": "Wirtschaft & Standort",
       "icon": "💼",
       "color": "#1a5c38",
-      "summary": "Die steirische Wirtschaft zeigt sich derzeit in einer angespannten Lage mit gedämpftem Wachstum und Herausforderungen durch hohe Kosten und Bürokratie, wobei einzelne Unternehmen durch Energiewende-Maßnahmen und innovative Strategien ihre Wettbewerbsfähigkeit zu sichern versuchen. Gleichzeitig bemüht sich die Landesregierung um europäische Vernetzung und Unterstützung für starke regionale Strukturen, während lokale Verwaltungen mit administrativen Problemen kämpfen.",
+      "summary": "Die steirische Wirtschaft zeigt sich derzeit in einem gedämpften Zustand mit unterkühlendem Wirtschaftsbarometer, kämpft aber gleichzeitig mit hohen Kosten und Bürokratie, während die Umsätze vorsichtig wieder anziehen. Parallel dazu positioniert sich die Steiermark durch regionale Erfolge wie die erneute Auszeichnung der Südoststeiermark bei der Mobilitätswoche 2026 und verstärkte EU-Vernetzung als starker Wirtschaftsstandort, der auf europäischer Ebene an Bedeutung gewinnt.",
       "items": [
         {
           "title": "Wirtschaftsbarometer zeigt steirische Wirtschaft unterkühlt - ORF ON",
@@ -15,22 +15,16 @@
           "date": "3. Dec 2026"
         },
         {
-          "title": "Energiewende in Weiz: So sichern steirische Betriebe ihre Energieversorgung ab - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFpONjZfcFRCcHItOTFIWER2b2xDVkhsb2RIVlM5Ry1EZ1N0d3NBRXg1VVExVzV6N1FOWVhRRS1sOGtZNjF2bmVvZmZscC10LWpoQzFMX2M0VXBLX1RieEVhQmZKbTNPay1ra0JIdGlVYVFIZ1dXX00ydHhTVTdpU1NPQzBTd0lWc1pHU1pTSlI5cmRQNzNBVmZkb0hTS3JCZ29UZUdfc1V2Mk9XTHc?oc=5",
+          "title": "Mobilitätswoche 2026: Wein- und Thermenland Südoststeiermark zum dritten Mal Preisträger - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWR1Q3Jfd2FfdVl3SkJNaVg5TFZyTjFSZ1BRaktBVGxPOUllNElidWNYSmFKdnNmcGJVVmZzd2hBN2xpZmNPZHc3Wmdhc3g1a1RUOXBxY0tMOThsWjBBRFROU1ZHcnQxS0p2ejh4N1J1bTUzVU5wenhOQzN3NmhPSV9yT1R1R3VYX1JTODN2anBKRXFBYjF3d1VCY3R4UVVMQmlYQ1dXUm5kbkpNcEtyMjFmZ2VYOG9hS1p0WVlPMXVMbm95X1VGMy1haWgzZw?oc=5",
           "source": "MeinBezirk.at",
-          "date": "8. Dec 2026"
+          "date": "9. Dec 2026"
         },
         {
-          "title": "Wirtschaftsbund zeichnete zwei weststeirische Unternehmer aus - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdDh4X1piV0xqZW9Pdjdqa0ZTdTBBbTlUVXNzajBmdUxPOTlaYWY0OHVkMlJ3bFJjM00yVlotMjQ5dzV6WVc0LTI5MVZSN041VmZ5SlZTemQ4SWxRTHJFOUVIdFYtTzVndjFVVGl2eWZucENlUkZpcTh3YzJVNzE4Ry1YUFZPckpLMDBKRWp0MktkWEpSZDhSQXVSLUdxZWh5OVIzbFZVXzU0OHc?oc=5",
+          "title": "Jakob Hofer übernimmt die Leitung in Kärnten und der Steiermark - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEdTajc4Z0ZxcGM3dU9jOEVBeWxVc2pwTE9IWkFuOWR5Tlo5eVQ0M011dnNqYV9lcWlkYUNUY3VveUM2aVYxa1hlWl9UWFc5cnZjR0Rhc3N1a3RJaEliYlVtWnZOTWhzVHVFM3EyTGZLTm5vbnp3ZTNnS08tX1FBWWFvNWxvVnBESGFoaFBuNVpMa25MdnJpdkVnVTByamhIb0ZyazNidDc3VXRqczItdQ?oc=5",
           "source": "Kleine Zeitung",
-          "date": "8. Dec 2026"
-        },
-        {
-          "title": "Verwechselte Bezirksdaten: Excel-Fehler löste Budgetnöte in obersteirischen Gemeinden aus - Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPekZ3b0d2bWpfY0N4UXJDd0NodmdXdmtjbVNIY2dEcllOaTk5WUlpcWVtNGY2aU1QVVpFdU1wal9oLUlaVzAyd3FVaWJGOU5iZVlZcXV4Z0QwN0Zkb2g2M3hGTXNpRHRYTy1RRlJzNmN1XzVjM2hrQ1ZOT2hDYnBRa1hhQ25sbnMzVEhiSm04MjBQMlBlTjcxUXdaeHFYeTFjV3l6OVNiaXFIWVFHU3RRQnEtSHpZQ3JIMnBWRVp1VXlGaUlhZkhjck82ZXU2cnlnV3RZ?oc=5",
-          "source": "Der Standard",
-          "date": "5. Dec 2026"
+          "date": "7. Dec 2026"
         },
         {
           "title": "LH-Stv. Khom im Ausschuss der Regionen und im Austausch mit EU-Verteidigungskommissar Kubilius: „Ein starkes Europa braucht starke Regionen“ - Kommunikation - Land Steiermark",
@@ -51,10 +45,16 @@
           "date": "3. Dec 2026"
         },
         {
-          "title": "Jakob Hofer übernimmt die Leitung in Kärnten und der Steiermark - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEdTajc4Z0ZxcGM3dU9jOEVBeWxVc2pwTE9IWkFuOWR5Tlo5eVQ0M011dnNqYV9lcWlkYUNUY3VveUM2aVYxa1hlWl9UWFc5cnZjR0Rhc3N1a3RJaEliYlVtWnZOTWhzVHVFM3EyTGZLTm5vbnp3ZTNnS08tX1FBWWFvNWxvVnBESGFoaFBuNVpMa25MdnJpdkVnVTByamhIb0ZyazNidDc3VXRqczItdQ?oc=5",
+          "title": "Wirtschaftsbund zeichnete zwei weststeirische Unternehmer aus - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdDh4X1piV0xqZW9Pdjdqa0ZTdTBBbTlUVXNzajBmdUxPOTlaYWY0OHVkMlJ3bFJjM00yVlotMjQ5dzV6WVc0LTI5MVZSN041VmZ5SlZTemQ4SWxRTHJFOUVIdFYtTzVndjFVVGl2eWZucENlUkZpcTh3YzJVNzE4Ry1YUFZPckpLMDBKRWp0MktkWEpSZDhSQXVSLUdxZWh5OVIzbFZVXzU0OHc?oc=5",
           "source": "Kleine Zeitung",
-          "date": "7. Dec 2026"
+          "date": "8. Dec 2026"
+        },
+        {
+          "title": "Was heute passiert ist: Was hat deine Region heute bewegt? - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUWdza3pIWWJVQ0F0NDBSM1gtQWUza1pHaVVKM09NY21ERVc5YVBTNURJVG5HUFdRVF9BS185amVmc18xZzY4TWdKMGVUYlduTzktdVY1X3JzOXdqRzRsYXV1cFpSMW1UZjJ5VUVrbm44ZTBaSjRIMnpoSW9wSG1reXRlOENmR1NRTV84QThIaHlJU3M?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "8. Dec 2026"
         }
       ]
     },
@@ -62,7 +62,7 @@
       "label": "Tourismus",
       "icon": "🏔️",
       "color": "#003399",
-      "summary": "Die Steiermark kämpft derzeit mit erheblichen Cyberbedrohungen, da die zentrale Tourismus-Website steiermark.com mehrfach Opfer von Hackerangriffen wurde und offline ging, während gleichzeitig politische Verhandlungen über eine Erhöhung der Nächtigungsabgabe andauern. Trotz dieser Herausforderungen zeigen einzelne Regionen wie Murau positive Entwicklungen mit Rekordnächtigungen, und der Wintertourismus wird durch Jugendförderungsprogramme gestärkt.",
+      "summary": "Die Steiermark kämpft mit massiven Cybersicherheitsproblemen, da die zentrale Tourismus-Website steiermark.com durch mehrere Hackerangriffe innerhalb kurzer Zeit lahmgelegt wurde. Trotz dieser Herausforderungen verzeichnet die Steiermark regional unterschiedliche Entwicklungen bei den Nächtigungen, während gleichzeitig Debatten über Erhöhungen der Nächtigungsabgabe und deren Auswirkungen auf Tourismusbetriebe geführt werden.",
       "items": [
         {
           "title": "Steiermark Tourismus Cyberangriff: 3 Vorfälle in 6 Wochen - shattered.io",
@@ -83,10 +83,16 @@
           "date": "3. Dec 2026"
         },
         {
-          "title": "Koalitionspoker um höhere Nächtigungsabgabe geht ins nächste Jahr - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzE2ZXB4T2U2Z0dnbkl5TFZtT2c2RExPWFdRZl9KODhRaWtYb1JyN09FNWtibjBGT0JCdkl6eE9IZ3ZQb29mcTREZzlvREEzY0RkX08xcGd2aDcxSzNDTXczUWtrN1NfZEVKdThoMmxvcVhDQUZIR2EwQTBWeU5SLUpoT3kwX2ZNemExWnhBX1V1N2tTcDdwY1BKb2VWNEZZbHh1NGpaLTZfV0NHalFLLXVUNEM?oc=5",
+          "title": "19 Wiener Betriebe fürchten wegen der Ortstaxe das Aus - gast.at",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0dNVUN1dVd1dnBKenFWWEtJY3gxcXZXSWFoOXB6MFBmT0FnN2loZXdDMFBOMVB2b1JQZWYzSjlkRkctMGR5QnpjVEJ0NFk5R0pBdmdPQTV5Z0VHVkdVTm5uN3hhNU5pcVdWVW5qQk5MQ1Z0TFF1Mm5QMURkdDVlV1JtNG1NY1F2RUVDeHdYSQ?oc=5",
+          "source": "gast.at",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "Haben Touristiker selbst Erhöhung der Nächtigungsabgabe vorgeschlagen? - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2lhcVc2RjlrUExtOVRBSjZDOWdSeTVrYlg0OFB6VjZGUEZiX2dvVVlNUjQ4N3FVYkhyeGZaVXlPNVItLWV1eEJYVDVTV2preDVfd3VWVS1BTHFRNS1PbEkwZnh2VE1CNzEyZHZIVXRvU3V6d0RXamtuNGtGZ2J1MHNGdDF1enZVaVJwQVRpa2VnMFYwVjM1SkdMY0sxRjZKdVhiZGpXZ0VuRkl5?oc=5",
           "source": "Kleine Zeitung",
-          "date": "2. Dec 2026"
+          "date": "4. Dec 2026"
         },
         {
           "title": "Erfolgsbilanz für Region: Region Murau feiert Rekord bei den Nächtigungen - MeinBezirk.at",
@@ -106,25 +112,25 @@
       "label": "Wissenschaft & Forschung",
       "icon": "🔬",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert Millionen in hochmoderne Mikroskopie-Technologien an der TU Graz, um atomare Strukturen sichtbar zu machen und die Fertigung von dreidimensionalen Nanostrukturen im Nanometer-Bereich zu ermöglichen. Die Medizinische Universität Graz erweitert ihre Forschungskapazitäten zusätzlich durch innovative Citizen-Science-Kooperationen, die Bürgerbeteiligung in der medizinischen Forschung fördern.",
+      "summary": "Die Steiermark stärkt seine Forschungslandschaft durch eine Citizen-Science-Kooperation an der Medizinischen Universität Graz und eine innovative Brandschutzplattform, die Sicherheitsstandards verbessern soll. Das Programm Spur!Wechsel unterstützt zusätzlich steirische Unternehmen beim Eintritt in zukunftsträchtige Märkte und fördert damit die wirtschaftliche Innovation der Region.",
       "items": [
-        {
-          "title": "Millionen-Investition in Graz: Neue Hochleistungsmikroskope ermöglichen Blicke auf atomare Ebene - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNakhKUVRRTjhhXzBEYVljQzhqcVJKSVZDemhleDdHcFhfWHZPT3NWWmp1Y0hRU0hqRmJnVW0xZ0x1NWIxcEhHdE9oT2YxTVVIT0FhME1UWnVVVzRPdWVmR21feVFJakJJZ2JkMGM2OE9xT3hXWjlBeHFNaXZPeEtOcGRUQWR5RXV3d2J3dWQxTkFPOUNZYWNCUWh4T1JoZ1ZON1Q5ZUluSC11Ykhzc2Y3bTNlTkxkRUlJTTMw?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "2. Dec 2026"
-        },
-        {
-          "title": "TU Graz ermöglicht die Fertigung dreidimensionaler Nanostrukturen mit 10 Nanometern kleinen Elementen - 3Druck.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVUVUWDQ2Vk5yN2lFQ2Joci1xaGpQbWNwZ0Fpc3Vic0dyUzZnczdGZ3JUdWZFdjQzQlphRkhSVF9jTlAySG1XaEpUVzBLeEVnTTNUd09jOWgxRy1jRmlCQVhqZGNwdG51X1h6YjBKbnA3RGplaVkyVk94dUwwSDdEaHlCcGVRUC0xN0FEZFFuNW0wYzI1a1ZQQU1JYjFod1ZYTUowZ3VsWG5iaF9EMXlUZkQ4NHlSUDJFZFMtVDIzT1JHeW0yOGZEOU81Mmg2SUQ5QkoxUnl2UVY?oc=5",
-          "source": "3Druck.com",
-          "date": "1. Dec 2026"
-        },
         {
           "title": "Forschungskooperation Citizen Science - Medizinische Universität Graz",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHNGRmduQm5FODU4Wk54QWM5MnE4bFNXdk5BRXF1cENKUG91RlRNdzV0MGJsNTdCUUxhVmllNlVuakdaRVZkeUFRYURua1VLZDc0TEF6WU9HVGZ3Rk02TXJkYjk4bUZnSUk5clBxUUpiZlpRcVlTSGg4Y1BoX3FFV1hpVTRYUGtrZVJwZE53?oc=5",
           "source": "Medizinische Universität Graz",
           "date": "3. Dec 2026"
+        },
+        {
+          "title": "Steirische Innovation: Plattform soll den Brandschutz verbessern - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUFZVM2dEandSMmhYQjJuaG9JNVJlQ1NsUTZuSk5PVUJsMFdRTVpWTndkYUZtUVRVRXA2NG1JQllxUW0zZk03YkxzY2YzVGNGSmZhOWZZNUFUSENGRDJ1OThxM2pOZVVHTVpTcFY0aXJpMHRxSDBad0FsNjdZQTIwdlJodHM3RDlWX2xaNzVpZVJMcnN2TUZUellEa3k0Sk0yQkNNa0RMR04xWFk2Wnc?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "Steiermark: Spur!Wechsel fördert den Markteintritt in neue Zukunftsmärkte - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1RXelJ1a3dUX1I3ZUF2TWQtN3luQW1MOERtakN5QmNlVW5ILVNWdHBJdTNYQXFMMDh6UGMxZEUxMmg4VmpHRzhjTVBIdXFLYUszSkcxbXZyVGFLZmhQV0JUMTFZRVJYYjNxM1hnVkQzdVlNQVFlTk9lR2ZqekVqZGtOYUVDa3o1VHVDRTdn?oc=5",
+          "source": "wko.at",
+          "date": "2. Dec 2026"
         }
       ]
     },
@@ -132,26 +138,8 @@
       "label": "Förderungen & EU-Programme",
       "icon": "💶",
       "color": "#5a5a5a",
-      "summary": "Der Kärntner Wirtschaftsförderungsfonds stellt 2027 mit einem Budget von 41 Millionen Euro umfangreiche Förderungen für wirtschaftliche Impulse bereit und setzt dabei auf unbürokratische, effiziente Abwicklungsprozesse. Die Steiermark zeigt unterdessen im Bereich des Onlinehandels starke Leistungen und positioniert sich als führende Region in diesem Segment.",
+      "summary": "Die Steiermark zeigt beim Onlinehandel überdurchschnittliche Erfolge, wie ein eBay-Report belegt. Dies unterstreicht das wirtschaftliche Potenzial der Region im E-Commerce-Sektor und könnte Anknüpfungspunkte für gezielte Förderungen digitaler Geschäftsmodelle bieten.",
       "items": [
-        {
-          "title": "KWF-Förderung: 40 Millionen Euro für Kärntner Wirtschaftsimpulse - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTRIRm9yZGlRLUFBNTBUQk5CNVc4djhIekVPdEhwYXQxWGd5cGc0aTVwMjJ0QXJ3MTlReGtfTW1oLUVLNF9rM19GMjZ1TklqLWY1SUFfYlZLOFc3VGtENjBZeTVVbmNNYWtaeUllR0lvQ09hT2d4cEpKQmxtenBudGdJNG9zWk9zbTg4Tmo0NVhjRTdkRkVwd0hNQndmV3JXazNkakRhWm53UGNwc0hTSTZR?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "1. Dec 2026"
-        },
-        {
-          "title": "Kärntner Wirtschaftsförderungsfonds präsentiert Förderprogramm 2027 - ORF ON",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbHoxOUJlNTJjckpxcXdOSkJoNkpoOTdWeGZHTnFtbG9OVWJmZmYycjFYRjNCdkVuR0FJZ2w1SW4tcjhqU3lZNWxHa0htTElTRFlseXpfcG5sX05IWkJZSHY3eHkyMU9qcjY0dkdRV0JyTklaTWpSUDFEaWNvQzR2RE5mM1lSZHc4LWhOZWYxa0tyUmxyNkR6a3NiVkdMeU9ORm8wMGljeUgzLTVxNzFDUHJTRzZNTVBBb3VKdkY2TGRGU1ZoN3ZUZUhFb0x2cUgtVHVUamZIQVI?oc=5",
-          "source": "ORF ON",
-          "date": "1. Dec 2026"
-        },
-        {
-          "title": "Kein Bürokratiemonster trotz 41-Millionen-Budget: Warum Kärntens Förderfonds jetzt auf Effizienz setzt - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSDA1a2xKSHExVGpQeXBQbzlmS1VYel9SbUlEZmtuNnN3WWtZdzdrWjRHVjJHUzZETkRXWncxZ0JYS3BoeHZQWFZvaGkyTEp2dU9PX1BEeS1mVTBad21LUDhfSEdZU3d6UW5hX0FJYUFkcG5iZ294WGtiSGRWUkRkTEVIcWFmWHVOT1d0cjdQN19aMkRsenUzXy15djRnUk5PR2dwLWFNa2RrZzZTZG03YVFaWFotNkphRVVaTmE4ZF9lbjZxSkkyYk9PQ0NZd0hEV2ZHenI4OA?oc=5",
-          "source": "5 Minuten",
-          "date": "1. Dec 2026"
-        },
         {
           "title": "eBay-Report: Steiermark beim Onlinehandel vorne – mnews - medianet.at",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTUzR0ttdEVZYWtQT2tJa2pBWm1RbVlJZ1J4UmNEdEVXVFJZOThxNlRsc3ZrSUxVMEFnYV9oR1JIWTc5bHU2QXQyMUthSFBsazlxYnM2N2ZiOEd2YW5pR0JwdEJkQUx6a3RsVUtXUDVZOW5rai1iOHdEZGdMbjRSWlNZSks1VGMybW5ZOF9TengxTHc?oc=5",
@@ -164,7 +152,7 @@
       "label": "Innovation & Digitalisierung",
       "icon": "💡",
       "color": "#7b4f12",
-      "summary": "Die Steiermark entwickelt sich zu einem führenden Standort für digitale Innovation und Onlinehandel, wobei Unternehmen zunehmend künstliche Intelligenz zur Optimierung von Serviceprozessen und Kundenservice einsetzen. Gleichzeitig werden Bildungseinrichtungen und regionale Betriebe wie Komptech und Saubermacher ihre KI-Kompetenzen ausbauen, um die Arbeitswelt der Zukunft zu gestalten.",
+      "summary": "Die Steiermark entwickelt sich zu einem führenden Standort für digitale Innovation und Onlinehandel, wobei Unternehmen zunehmend KI-Technologien zur Optimierung von Kundenservice und Geschäftsprozessen einsetzen. Parallel investiert die Region massiv in grüne Technologien wie Wasserstoffproduktion und positioniert sich damit als Vorreiter für nachhaltige Industrielösungen im österreichischen Wirtschaftsraum.",
       "items": [
         {
           "title": "eBay Digital Density Report: Steiermark vor Wien – Onlinehandel stärkt Regionen abseits der Hauptstädte - OTS.at",
@@ -179,10 +167,10 @@
           "date": "7. Dec 2026"
         },
         {
-          "title": "KI optimiert Serviceprozesse in Unternehmen - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ReEl4WkZ4M0M2ZVoyYURkXzJwS0tnaTlpeHgzamIxREM1cW90MEQ2bFJhWml4X3NlRUFwRUdPX05DaFdGbklhUXVULThOSnNmVlBtUQ?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "3. Dec 2026"
+          "title": "KI-Suche findet fast die Hälfte der heimischen Hotels nicht - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVW5oT1VGWmNfelp1bXF1R1VPaVRabm9DR3NjOXRoSWFKU3RXdk0yYXJCNkYyZWxoQlpxQkFSZGM5dkFHRUl0SmtjbFhqcTUzT2l1bjlEY0k1alpkYXhxRUZzZ0o3UmZuTHpMSEdzWVBWQk5wR01XdlJ5N1kwUFdSRUs2Y3lHc1ZTMmV0VDJ0WVk0YlByQzR6cU8yN0VsR3dmU25tdWxqLTN2dw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "4. Dec 2026"
         },
         {
           "title": "Neues KI-Projekt: Wie ein Gössendorfer die Suche nach Mittagsmenüs in der Region erleichtert - MeinBezirk.at",
@@ -191,22 +179,28 @@
           "date": "2. Dec 2026"
         },
         {
-          "title": "KI-Suche findet fast die Hälfte der heimischen Hotels nicht - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVW5oT1VGWmNfelp1bXF1R1VPaVRabm9DR3NjOXRoSWFKU3RXdk0yYXJCNkYyZWxoQlpxQkFSZGM5dkFHRUl0SmtjbFhqcTUzT2l1bjlEY0k1alpkYXhxRUZzZ0o3UmZuTHpMSEdzWVBWQk5wR01XdlJ5N1kwUFdSRUs2Y3lHc1ZTMmV0VDJ0WVk0YlByQzR6cU8yN0VsR3dmU25tdWxqLTN2dw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "4. Dec 2026"
-        },
-        {
-          "title": "Neue Lehrpläne: Wie HAK und HAS Schüler ab 2027 auf die Arbeitswelt vorbereiten - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0xpQ3B2b0d1b3UwRjBNMkx5YVJucXNSMUkyX2pKdTRtWGlVZmF3dUN0U1JESWNobmtIa29FV3ZDSUtoZkxjeUwtOTNmaFNycjR3d2dkRVVNdXRzSGttU3FiZDNMUFBJdVRoRlBiUjN3Z2FTTkhITjFTNFFwQ3VoYmEtcUM4cjFRUWg4X0g4eFlzOUpBSTJkSzJqYUtQc0hOTVUxZHNhaHV2M2hHNHgzNzZMZTlzVS1HdzRhNFBCc3hscU5lcWc?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "7. Dec 2026"
+          "title": "KI optimiert Serviceprozesse in Unternehmen - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ReEl4WkZ4M0M2ZVoyYURkXzJwS0tnaTlpeHgzamIxREM1cW90MEQ2bFJhWml4X3NlRUFwRUdPX05DaFdGbklhUXVULThOSnNmVlBtUQ?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "3. Dec 2026"
         },
         {
           "title": "Komptech und Saubermacher: Graz-Umgebungs Betriebe setzen auf KI-Agenten im Kundenservice - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckRMcnRYQ1ZzemNJMW55bTZKU0hsMm5Oa0JLVkFLcG1DVUZ5OXdQN3dCRUtQNmRySVNGRXlfd0FaLUs2c2pPdm9YVjFFS0R0ZHhONFFMTE5fZzdYOVF2ZFgyMWpOamgyWEVuWHBXZGxyeHUtR0FMcVlLeDBqZU5sSnFlZzViaVk1RWloN09jTHFoelBqY1pacGdGQ2tIWEtsXzZXZXhSQ1Z5b3ZUTF9HMkZZWG9pZWJVQUpjZWhYUzBGZw?oc=5",
           "source": "MeinBezirk.at",
           "date": "7. Dec 2026"
+        },
+        {
+          "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVTRWTTZEd251MGJ2anVrNVllZUdxakdaV1gtNkVuSkJEUlBXQ2M4UGxWZFVjSDFleTdIdXo2d21pekVLRlJUdkZKS3JkUzVpUnc0ZjA5Z2l6V1dqWXI0?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "25 Mio. Euro-Projekt: Baustart für größte industrielle Wasserstoff-Anlage der Steiermark - OTS.at",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1I5OWl5T0xNcmhXWkxsN203cTY1NmJsckxMU1Y0U1VERzd3YW5HUThsOUkwcXl6N2d1WTJQT3REaUFiVERYOFVhZDRKT2VwbzZNcG5MNENIRzNEbDRYOWJ4b2JEVE0yWkc2dkZsclBXV29sQnhQYUFkTkZEaVNNUnFvR2hhUGNJQ2VyRlR2U0hlNV9sbzFGWDNDUmY5WmhUVHhra055NGsyYVo4b0dHWkVSbXN2U3gwdGZfTmxVUmJtYXlVWUlXYUxCaG45TG9jYVVjdk80My0yT0kycDY0?oc=5",
+          "source": "OTS.at",
+          "date": "9. Dec 2026"
         }
       ]
     }
