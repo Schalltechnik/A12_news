@@ -1,18 +1,30 @@
 {
-  "generated": "15. December 2026, 22:05 UTC",
+  "generated": "16. December 2026, 13:43 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "wirtschaft": {
       "label": "Wirtschaft & Standort",
       "icon": "💼",
       "color": "#1a5c38",
-      "summary": "Die Steiermark profitiert von Infrastrukturinvestitionen wie der Koralmbahn, die regionale Wirtschaftsräume zusammenwächst und Wertschöpfung in Millionenhöhe durch Tourismus und Mobilität generiert. Gleichzeitig belastet ein hoher Kostendruck die Wirtschaft insbesondere in der Hochsteiermark und bremst das Wachstumspotenzial, das durch diese neuen Verbindungen entstehen könnte.",
+      "summary": "Die Steiermark profitiert von strategischen Infrastrukturinvestitionen wie der Koralmbahn, die neue Wirtschaftsräume erschließt und regionale Wertschöpfung in Millionenhöhe generiert, während gleichzeitig Unternehmensgründungen und Frauenunternehmerinnen neue Impulse setzen. Allerdings zeigen sich auch Herausforderungen durch eine steigende Insolvenzquote und strukturelle Schwächen, die eine differenzierte Wirtschaftspolitik zur Stärkung der regionalen Wettbewerbsfähigkeit erfordern.",
       "items": [
+        {
+          "title": "Stärken und Schwächen: Wirtschaftsforscher analysieren die Region - Das sind die neuen Pläne - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzdhQ2lKNG4tSnRFaWdVWTRKZHV6VlpaQ2dhUllsMlQ2MFI0a3ZZTjJnRWxCX2l0M0F3S2FpRGJ6cFZGaHZNZUNMMlpJcHdVcnF5ekdoMzA1aGZBNGNIdU9GVTBua3hNVHotWVFDMWcxRHQwTGFnamEycUp6Y1JKX3N3cW9FOVhUZ25Uejh1NmlYMjNmQkdjbW5UMW4xeUtDQ2FOSmJqLVRlUlljS1NwalVuWEFaLWU3NklqeGhvSQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "16. Dec 2026"
+        },
         {
           "title": "Ski-Opening als Wirtschaftsturbo für die Steiermark: Studie belegt Wertschöpfung in Millionenhöhe - Land Steiermark News Portal",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xQU5MbkpLSHVlNElrUnJodUdjQ2RNNGhXLVVLanlCdWFHOWRyc2dGY2RUTHMyOUVoWC1FUDhYNW5LeTVtRmoxc0FyemtMV2xPOExyMnZSV0dMT0c2b0NxLWlUMlhzZXNEQ2V3VjZnQQ?oc=5",
           "source": "Land Steiermark News Portal",
           "date": "12. Dec 2026"
+        },
+        {
+          "title": "So starten Fürstenfelds Wirtschafts-Frauen neu durch - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2oxek5DU2JjcUtrVE9vUEVNeS1qSnJwQWNnWnpGTVVISnM4VWhTMlBjeWNFUUZrVFNOWHlIM2x2Mk5Uejd5WDZoejE4VFpBNWo5REtxdjg1SEtITE91UDl1YXpiNlJSSkR4Zy1IbXpOekJBcmNIRFhrVTQ5cHdnclBGbERQNFpmX3hpMTdoa1k4bDFlLWsxYjBjVnl3ckhl?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "16. Dec 2026"
         },
         {
           "title": "Ein Jahr Koralmbahn: Ein Wirtschaftsraum wächst zusammen - wko.at",
@@ -27,18 +39,6 @@
           "date": "12. Dec 2026"
         },
         {
-          "title": "Wirtschaftsbarometer: Hoher Kostendruck belastet die Wirtschaft in der Hochsteiermark - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE1xa0dIYUdCVEloQ2d2YTVkNTRlS0pHV25BbngzNFUwd3owTUh0cW5JSTNiRWtYQm5jUUMtT0FnWTRpbFZJckNMbEc5c1JsbnB5czgxS3dyeWp3cEN2TU5GVzZOTGFnNWFVNVFzWVRrWlBTVWN6cFlPTHQ5X0Mxd2luX1EzZkZuVGpraE1QcEZ3eFJxYXNJX2dkV0VwTVRuNFpYaVJSYWthSzBQVlFVZzFWbURBMkdSQkxIRg?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "12. Dec 2026"
-        },
-        {
-          "title": "Kärnten führt österreichweit beim Wachstum im ersten Halbjahr 2026 - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ25sLWx6VFpVenZRZFkyMkRzVFdpYWdSTkVfaXpfX2xodHBDWG9hcDRiLWRTb2NpQjRlUHl0dV9WZGQzYU14N2c3UG1vS1ZXdTZBLXJsY2t5NWxORDhOVV9jU3dIdThieWVnMkM2OUdYclp1bWhlWklaQ1dLQ1ZXY2ZiUjNyRHh6V2N1YlpkMElPNjA5Y0dpNmhoblFobEsydlV6NXVsRklnZw?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "15. Dec 2026"
-        },
-        {
           "title": "Ein Jahr Koralmbahn: Kärnten und Steiermark wachsen wirtschaftlich zusammen - Mein Klagenfurt",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUpNcXIyeVVhRTBib2VGM19FZXYydXp2SXQ0RE5peDBMZ25MR3FMTk1RM3lvVHB0cEJqVjRWWnNHNFhESWd2d3BaUHpjamRZR3k0VF91eGtQc19FaS1GVWdmVU92NjZwWTc1enE4MzFOSDZXUU5HSmZ0ZXJtRE92X1E0dWtseFdBdHZXSEMzX1hRbTFDbTNxM083RElUb3ZDaXZRUG9BZ1ctWkhRckFnYTdDaXVvbEJwVDFYbEtTSVBKWUI4OTBkSm9FWndEdTlzV2JKZXFfN3VhVFlVVUg2QzZLUHJkUy1CUmk2Q2RR?oc=5",
           "source": "Mein Klagenfurt",
@@ -51,10 +51,10 @@
           "date": "11. Dec 2026"
         },
         {
-          "title": "Die Koralmbahn als Tourismus-Turbo für Steiermark und Kärnten - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1hKZWRIeUVLVmZoNUZ2UzVKeXdWRURVbllUemFEc1B5WWY1MWxqTlE1Qk1xSHF6TTNSLUpDVWFZUFcwOFpmN1VvWlU1YUwySkExNVdHeEd1dmF2cUlSdkhsRWQ4a1QtdmM1bTE4dUhZT0plb2s0T0c2VFhrVWNlMXNmbmI4YmFGOHRmX1ZiRGFHaldqUXViRURxWkd1eWZ5LVB5NE9yWm0yTmhMT0E?oc=5",
+          "title": "Mehr als zwei pro Tag: Steirische Firmenpleiten ziehen an - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1I0MFFUOXhmOHByUHBuTmFITEZhV1gzZzRwSTk3eW1EUUVDYThWb3BiRnNaa3Y1RGtlQ29xMmJxNkdnd2tNNUVzYXkzcTJwQWJSRGhLV293ZjhUT3liS0NTY1RqSVBtWDVFRE9McHBTc2dYS29XYXZPaWJhVmI1NHRoSlRrT0Vkenk4cE5RSjJDcmp0R29ieVNTbXUwcnJZakUtSA?oc=5",
           "source": "Kleine Zeitung",
-          "date": "10. Dec 2026"
+          "date": "16. Dec 2026"
         }
       ]
     },
@@ -62,8 +62,14 @@
       "label": "Tourismus",
       "icon": "🏔️",
       "color": "#003399",
-      "summary": "Die Koralmbahn etabliert sich als bedeutender Impulsgeber für die steirische Tourismusentwicklung und trägt zur Stärkung regionaler Wirtschaftsräume bei, während gleichzeitig Investitionen in Infrastruktur und Erlebnisangebote wie in Bad Radkersburg sowie positive Nächtigungstrends in etablierten Tourismusregionen wie Murau das Wachstumspotenzial des steirischen Tourismus unterstreichen. Besondere Aufmerksamkeit gilt dabei innovativen Angeboten in Thermen- und Vulkanlandregionen sowie der Stärkung von Nischensegmenten wie dem Urlaub am Bauernhof, die zusammen ein diversifiziertes und widerstandsfähiges Tourismusportfolio der Steiermark bilden.",
+      "summary": "Die Steiermark setzt auf mehrere Säulen zur Tourismusförderung: Die Koralmbahn fungiert als wichtiger Wirtschafts- und Tourismusmotor für die Region, während Nächtigungszahlen in Bereichen wie Murau positiv entwickeln sich und Genuss-Initiativen wie „HochGenuss\" sowie das Thermen- und Vulkanland die kulinarische und kulturelle Attraktivität stärken. Ergänzend werden kulturelle Veranstaltungen und Musikförderung als Tourismusanker genutzt, um die Steiermark als vielfältiges Destinationsziel zu positionieren.",
       "items": [
+        {
+          "title": "„HochGenuss“ 2027: Als Genuss-Juror dabei sein und steirische Schmankerl verkosten - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGQwY2g5S2VjNVNabTJWZG9fY2RjMjY4YVZHRjVqZjk2T3hfd3laYjMxTnZobDZEYzRQd0Nuc1BPdEFYSzZSOXY1VnNNSWxPRk9sSXBCS29fR0xGcnZ5dWdIc3MzU1U5M2VPRGE3M2hGVUFlcFpnQ1JzQVVOcDdPdlR3bmEtekF6c2tlV2t0bGZxZ2l4VW44QXlLZkc2LXp5clpabl9xd2xVZkZjTTJDU05VTkl2eUxVWnpv?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "16. Dec 2026"
+        },
         {
           "title": "Die Koralmbahn als Tourismus-Turbo für Steiermark und Kärnten - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1hKZWRIeUVLVmZoNUZ2UzVKeXdWRURVbllUemFEc1B5WWY1MWxqTlE1Qk1xSHF6TTNSLUpDVWFZUFcwOFpmN1VvWlU1YUwySkExNVdHeEd1dmF2cUlSdkhsRWQ4a1QtdmM1bTE4dUhZT0plb2s0T0c2VFhrVWNlMXNmbmI4YmFGOHRmX1ZiRGFHaldqUXViRURxWkd1eWZ5LVB5NE9yWm0yTmhMT0E?oc=5",
@@ -71,9 +77,9 @@
           "date": "10. Dec 2026"
         },
         {
-          "title": "Bad Radkersburg plant Großes: Neue Zipline und Millioneninvestitionen für die Region - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0JYWldfTV8tMzFOQmlrOGR5M0VNZ2xMbml0eHhBaXo4cDlYUDBESmI3Tk0xWFRfeW1iQkRld3B1OFNheENLR21DNjRGR1o4RVpfSlp0aFBBNWxIejRrRHhhUzY4eXFkUGJnbUVZclBfOU1EWXJ3cTJIWi1BblVwaF9MT1ZRUjJkQTVsam5MdHh2bUlhRWRzM0s2czd3LWZXakEzWThZc1pHWHp3OFFiT2tSS19feUZvZlE?oc=5",
-          "source": "MeinBezirk.at",
+          "title": "Paul Pizzera und Antenne Steiermark suchen den nächsten Musikstar - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFdLamdNLXNVTGF3c3BJbjJlV0xjbHZyOE1ISEcyTzRZVWNaelpEMFRYQ05pRlQxcElPTVFscWhva0FwTFRVakQ4V19iS3RjX3dTVFBHekpVNVpXNTJhcFVLU1Z5TkhEYXI0bWg1Yldwa2pWbGttYVpOLXkwa21uVEs1a2x3RkFpanNHSU9nNU9kODFDR0Q1bTcxRWtUemxHSER2TnItOHoxUQ?oc=5",
+          "source": "5 Minuten",
           "date": "15. Dec 2026"
         },
         {
@@ -89,22 +95,16 @@
           "date": "13. Dec 2026"
         },
         {
-          "title": "ON STAGE: Paul Pizzera sucht steirischen Nachwuchs-Act - Pressefeuer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnNRMWRLZzc3TjZiUFFNUUNiQU1zaVRrblBmVWZLem1MdHZXRmR0S3luanpVVjFpQlptdnVlbG5zN0Q4R2x1Nk5hdzNJejJhb2hLMjh4X1hEZURJUmJNQ21BZkNUQ296TFdjekpuelpfX0R6Sm51T2hqOUVITFVJMzVvbkxfbm5GdkVzdWlpdVU?oc=5",
-          "source": "Pressefeuer",
-          "date": "14. Dec 2026"
-        },
-        {
-          "title": "Urlaub am Bauernhof hat neue Bezirksobfrau: Sabine Köck folgte Anneliese Feiel nach - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ3lBSUIwSE9QODY3cHBnUUZwUENJVFQyMzhaUE40QUNYblFYZE50azE4aU03TDlkWGx3OUFNanUwbFJRWTJHZDRuSjQyWm1jMTR4cVJUYU14Z21RZTY0aXAtQ3VnN2xhS0ZrNUx1dnhaSTdXSnhfSndYZ1MxMXZUdE1KM3A0SzFmcmxuZTE5QVNleVE?oc=5",
-          "source": "MeinBezirk.at",
-          "date": "13. Dec 2026"
-        },
-        {
           "title": "Tourismusverband Murau freut sich über Plus bei Nächtigungen - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblVNdXBqQ1BiaEc0Ui1GdFNuTWV6U2thdkJXYmZJWDNqUlBUUVFDVGdGa0JhdUlxQTdZOERiNm5sVUJCb1dWVXJYY2hEcjdZU1F6cDJrQ0xfQ0lhTlp6c1ZSbzFrYzVEY185NEtkZkVDRER3VFE4YVVUWkwzS0J1TDVoTkxZZ3dqSkpoa3VpeG1JT1ZCT3hReHJESU81T0tDcDVnMVNkV29aclJU?oc=5",
           "source": "Kleine Zeitung",
           "date": "12. Dec 2026"
+        },
+        {
+          "title": "ON STAGE: Paul Pizzera sucht steirischen Nachwuchs-Act - Pressefeuer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnNRMWRLZzc3TjZiUFFNUUNiQU1zaVRrblBmVWZLem1MdHZXRmR0S3luanpVVjFpQlptdnVlbG5zN0Q4R2x1Nk5hdzNJejJhb2hLMjh4X1hEZURJUmJNQ21BZkNUQ296TFdjekpuelpfX0R6Sm51T2hqOUVITFVJMzVvbkxfbm5GdkVzdWlpdVU?oc=5",
+          "source": "Pressefeuer",
+          "date": "14. Dec 2026"
         },
         {
           "title": "Thermen- & Vulkanland Steiermark: Wintergenuss mit Erfindergeist - Gaultmillau.at",
@@ -118,7 +118,7 @@
       "label": "Wissenschaft & Forschung",
       "icon": "🔬",
       "color": "#c8102e",
-      "summary": "Die Steiermark intensiviert den Wissenstransfer zwischen Forschungseinrichtungen und Wirtschaft, wobei die TU Graz gleichzeitig vor Sicherheitsrisiken autonomer KI-Systeme warnt. Innovative Projekte wie ein diagnostischer Stuhl aus Graz und mathematische Lösungen für die Energiewende zeigen das breite Spektrum der regionalen Forschungs- und Entwicklungsaktivitäten.",
+      "summary": "Die steirischen Universitäten, insbesondere die TU Graz, treiben durch direkten Wissenstransfer Innovationen voran und warnen gleichzeitig vor Risiken wie autonomen KI-Würmern. Grazer Start-ups wie NEXTSENSE entwickeln innovative Technologien – von intelligenten Diagnosestühlen bis zu fortschrittlichen Sensorsystemen – die zunehmend auf dem internationalen Markt Fuß fassen.",
       "items": [
         {
           "title": "Direkter Wissenstransfer im Süden Österreichs schiebt Unis an - Kleine Zeitung",
@@ -133,16 +133,22 @@
           "date": "15. Dec 2026"
         },
         {
-          "title": "Strom der Zukunft - Energiewende mit Mathematik - TU Wien",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFpaUjM1aUZkc2JxT2F0OE0zN1BGZXhCZ2lYS2JSSUw0S3Q0UnctQUcxZ2lhQXlaZkZ2SjZIbTRtZ2RrNjFYaTRYdzN1YzBMWnhRX1RCdnMzVEZwWGYxTlhPZUdnVjh0LWY4Y1NJR3NpbnVyNmliSU9UV291ZXNSdkZ6aE1VTGV0TEE?oc=5",
-          "source": "TU Wien",
-          "date": "15. Dec 2026"
+          "title": "null - austria.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFotOHdiajRUazVfQUlVVk14bXRGU0pjUEQ5SG1lbTJPcXpuOGZUd0x2aFNzMEdCekJ4STV4T25aVFlKMUJYb180ckluOXduUVQ2RVJ4VFlDUC1vV3hUNFhwM2NVaTZVYl9rNjR4UzlaNXlhcm9TZG5XR3FGbWx0NWg3eTlmSTVfUk1KZ19zU1RFNjhzaWdxMXpB?oc=5",
+          "source": "austria.com",
+          "date": "16. Dec 2026"
         },
         {
           "title": "Start-up aus Graz: Dieser Stuhl untersucht Sie komplett in fünf Minuten - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT09UVkVIMHV0cHRyVnVSWS1HRDkwQWUxakJnalU2UHkzaVhQd3dWdFhWbUd5UXhVNWstdWpxOFVhbWs4RDVRN2lKa21WMnpBRVFvU3NneVgzUHdfTDFwbHdVazNLNlhMb1kxdU4tbWhuTGk5ZEVrZ1lOWHRtN2NNYWVnREdfUnl0aGdXVzliSXZMSlo5cDAtcWNMR0ZSRm1NS19obVpDMmVYNXVIT0t6SFJfTkhrbTdw?oc=5",
           "source": "Kleine Zeitung",
           "date": "11. Dec 2026"
+        },
+        {
+          "title": "Die Grazer NEXTSENSE GmbH wird Hexagon im Marktauftritt - Wirtschaftszeit",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVFSSng2Q09lN2k3ZmhHcmlWTHZpQnc3TzAxS1E4Rzg2Sk5WVU1jbHh4Mm5rRzBvWWJMS3RfMFF2V0VkdkhjZDBmbXFRdkgxZWVKdXhhNDB1RzA2REYtMnprZ2pRTUNncEFFb2FGTWJKVUNibHowQnNiODhVUk5fNndIcVFQWEZsaFN2bGg1ZWl5RXdXNF9N?oc=5",
+          "source": "Wirtschaftszeit",
+          "date": "10. Dec 2026"
         }
       ]
     },
@@ -150,7 +156,7 @@
       "label": "Förderungen & EU-Programme",
       "icon": "💶",
       "color": "#5a5a5a",
-      "summary": "Die Steiermärk erhält 20 Millionen Euro Förderung für die Autozulieferindustrie, wie SPÖ-Politiker Moitzi bekannt gab. Diese Unterstützung soll die Wettbewerbsfähigkeit des strategisch wichtigen Wirtschaftssektors in der Region stärken.",
+      "summary": "Die Steiermark erhält 20 Millionen Euro Förderung für die Unterstützung von Autozulieferern, um die Wettbewerbsfähigkeit dieser strategisch wichtigen Branche zu stärken. Diese Mittel sollen Unternehmen bei der Modernisierung und Anpassung an neue Technologien helfen.",
       "items": [
         {
           "title": "Moitzi (SPÖ): 20 Millionen Euro für steirische Autozulieferer - austria.com",
@@ -164,7 +170,7 @@
       "label": "Innovation & Digitalisierung",
       "icon": "💡",
       "color": "#7b4f12",
-      "summary": "Die Steiermark investiert massiv in grüne Technologien und startet den Bau der größten Wasserstoff-Produktionsanlage des Bundeslandes in St. Martin im Sulmtal mit einem Investitionsvolumen von 25 Millionen Euro. Dieses Projekt unterstreicht die Positionierung der Region als innovativer Standort für zukunftsweisende Green-Tech-Lösungen und nachhaltige Energiewirtschaft.",
+      "summary": "Die Steiermark investiert massiv in grüne Technologien und startet den Bau der größten Wasserstoff-Produktionsanlage des Bundeslandes in St. Martin im Sulmtal mit einem Investitionsvolumen von 25 Millionen Euro. Dieses Großprojekt unterstreicht die steirische Vorreiterrolle in der Dekarbonisierung und positioniert die Region als bedeutenden Standort für nachhaltige Energielösungen und Green-Tech-Innovation.",
       "items": [
         {
           "title": "Bau der größten Wasserstoff-Anlage gestartet - steiermark.ORF.at",
