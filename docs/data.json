@@ -1,13 +1,19 @@
 {
-  "generated": "17. December 2026, 08:49 UTC",
+  "generated": "18. December 2026, 08:43 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "wirtschaft": {
       "label": "Wirtschaft & Standort",
       "icon": "💼",
       "color": "#1a5c38",
-      "summary": "Die Steiermark profitiert von strategischen Infrastrukturinvestitionen wie der Koralmbahn, die einen integrierten Wirtschaftsraum mit Kärnten schafft und regionale Wertschöpfung in Millionenhöhe generiert, während gleichzeitig der Standort durch wachsende KI-Unternehmensansiedlungen an Zukunftskompetenz gewinnt. Tourismus und Verkehrsanbindung fungieren dabei als zentrale Treiber für wirtschaftliches Wachstum und Arbeitsplatzentwicklung in der Region.",
+      "summary": "Die steirische Wirtschaft profitiert von Infrastrukturinvestitionen wie der Koralmbahn, die regionale Wirtschaftsräume verbindet und Wertschöpfung generiert, wird jedoch durch hohe Kostenbelastungen und Druck auf Unternehmen gebremst. Trotz dieser Herausforderungen zeigen steirische Unternehmen und Initiativen wie das Ski-Opening und lokale Wirtschaftsfrauen-Netzwerke Engagement und Innovationskraft, um die Standortentwicklung voranzutreiben.",
       "items": [
+        {
+          "title": "„Danke für Ihren Mut, Fleiß und Einsatz!“ - wko.at",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1QXQ5ajRIVjF5bFcwV1g4c2NYc2Y2RGphdFZUXzJOV3ZPd3FvY0pXX3JwRlZabG1SSEM3bUNGcERScG1PVXdSSFRtSG05eEtzRWpUS3FYSUljdDc5V0lQWHpLUlVzN2Q2N1ZCVmtwR09hM3ZtNzJR?oc=5",
+          "source": "wko.at",
+          "date": "17. Dec 2026"
+        },
         {
           "title": "Ski-Opening als Wirtschaftsturbo für die Steiermark: Studie belegt Wertschöpfung in Millionenhöhe - Land Steiermark News Portal",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xQU5MbkpLSHVlNElrUnJodUdjQ2RNNGhXLVVLanlCdWFHOWRyc2dGY2RUTHMyOUVoWC1FUDhYNW5LeTVtRmoxc0FyemtMV2xPOExyMnZSV0dMT0c2b0NxLWlUMlhzZXNEQ2V3VjZnQQ?oc=5",
@@ -15,34 +21,22 @@
           "date": "12. Dec 2026"
         },
         {
-          "title": "Ein Jahr Koralmbahn: Ein Wirtschaftsraum wächst zusammen - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUs3NGpxN3c4WWVjZW5iUThwbk5ybnQ5Q2xXWk9aN1FjRFBQRU44UTRVU2RnX05NMHozVkw0RGtyUEZPQ3RWV0F3TVhrdmNIb1BiN1l1V1FKTjZCX0U1Tm9yN0hxVnhIM1kwRkl2VnZPaUlPcVpKcW53SldNNUxKQWdlRk5MQTBIS21OdmdR?oc=5",
-          "source": "wko.at",
-          "date": "11. Dec 2026"
+          "title": "ChariTREE 2.0 sammelt Geld für Kinderkrebshilfe - holzbau austria",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWNzU1E3LXhtejVfSnViMVM4Z1VsQnExWlY3ekNXcmFBdlV4dmRxempRRzZFYzNBWkZraHdwenBoM1NjWXpuMHA1UE5FV3ZQYWl5WmxKU0huVjFtVmh1Q2FkVHEyOUN6WGZlSmMyTzl1bDU2XzhaZnYyYWdJNnFIdUFlMHhFY2JKTFlPLVUycXFOWkszdlBMX3RldTQ?oc=5",
+          "source": "holzbau austria",
+          "date": "17. Dec 2026"
         },
         {
-          "title": "Stärken und Schwächen: Wirtschaftsforscher analysieren die Region - Das sind die neuen Pläne - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzdhQ2lKNG4tSnRFaWdVWTRKZHV6VlpaQ2dhUllsMlQ2MFI0a3ZZTjJnRWxCX2l0M0F3S2FpRGJ6cFZGaHZNZUNMMlpJcHdVcnF5ekdoMzA1aGZBNGNIdU9GVTBua3hNVHotWVFDMWcxRHQwTGFnamEycUp6Y1JKX3N3cW9FOVhUZ25Uejh1NmlYMjNmQkdjbW5UMW4xeUtDQ2FOSmJqLVRlUlljS1NwalVuWEFaLWU3NklqeGhvSQ?oc=5",
+          "title": "Wirtschaftsbarometer: Hoher Kostendruck belastet die Wirtschaft in der Hochsteiermark - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE1xa0dIYUdCVEloQ2d2YTVkNTRlS0pHV25BbngzNFUwd3owTUh0cW5JSTNiRWtYQm5jUUMtT0FnWTRpbFZJckNMbEc5c1JsbnB5czgxS3dyeWp3cEN2TU5GVzZOTGFnNWFVNVFzWVRrWlBTVWN6cFlPTHQ5X0Mxd2luX1EzZkZuVGpraE1QcEZ3eFJxYXNJX2dkV0VwTVRuNFpYaVJSYWthSzBQVlFVZzFWbURBMkdSQkxIRg?oc=5",
           "source": "MeinBezirk.at",
-          "date": "16. Dec 2026"
-        },
-        {
-          "title": "KI-Firmen in Österreich: 346 Unternehmen im Jahr 2026 - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUERCQndPeVhaakd1Q2h2SV9WQzZldXZDdXUyQ0p0YTd5VnhSRW5Bd1liSG9EYlBSNTJsLW1IMXQ5T0tWWExPcTBidUl1MHBTUVoyS0ZnQi1HSUdwamx1MGpHaTlNVHR4NUdXamNKLUJlaU1vcVU4Ni1MRFFfanBQWXJ2SU90dFZyX3BlRmItVUJHUVZUeGV4VkFYcXR0VjRYV0RNc2YyZXFJa0VtaHc?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "16. Dec 2026"
-        },
-        {
-          "title": "Koralmbahn verbindet Wirtschaftsräume - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LM3ZKZm04RjhUT2hxMGNDOGEzbHhDYlY3UXEwQ29TVjh6OG5mQ2xIVzZTYm1GbjdmZkFJX0M4R3VjV2FveEJlTnVLUlBjTjROMjFiUA?oc=5",
-          "source": "steiermark.ORF.at",
           "date": "12. Dec 2026"
         },
         {
-          "title": "Wirtschaftsbilanz: Ein Jahr Koralmbahn: Wo sich der Süden schon verändert - Wirtschaftsnachrichten Süd",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMG5UNWEzUC01Y2ZScmNJUHVXSEFMSXM4ckdheG91cVd2OE1iZ2RaZVZqSldENnJQT2xyLWlST29ZeldqY2VtV3lBb1BjX1dBb0xtaHZXcXJtQTZxeWhjclh6UFJLYU5kYURpX1dvMWhreWJhdl9NLWR5UjNzVUlRMkdmWDZMT1BhamtZU0ptU3U?oc=5",
-          "source": "Wirtschaftsnachrichten Süd",
-          "date": "11. Dec 2026"
+          "title": "So starten Fürstenfelds Wirtschafts-Frauen neu durch - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2oxek5DU2JjcUtrVE9vUEVNeS1qSnJwQWNnWnpGTVVISnM4VWhTMlBjeWNFUUZrVFNOWHlIM2x2Mk5Uejd5WDZoejE4VFpBNWo5REtxdjg1SEtITE91UDl1YXpiNlJSSkR4Zy1IbXpOekJBcmNIRFhrVTQ5cHdnclBGbERQNFpmX3hpMTdoa1k4bDFlLWsxYjBjVnl3ckhl?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "16. Dec 2026"
         },
         {
           "title": "Ein Jahr Koralmbahn: Kärnten und Steiermark wachsen wirtschaftlich zusammen - Mein Klagenfurt",
@@ -51,9 +45,15 @@
           "date": "11. Dec 2026"
         },
         {
-          "title": "Steirisches Vorzeigeunternehmen trauert um Seniorchef - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnVVSkVoc2xxZmtUajcxU0ZmckRQRGtoU2FvanowZGVMWXIwZTJGLVlDaGVpa1NOanRJcmoyZ1hfcWlRWkRXTldvSFliZDFlbUd0UDhxeUVxaGdIdjFJZjl5X3FqUkJvcGp2ZW1IX3kyVFI3eXY3ZDdtTkY2MTY2Z3E2VnVjZmxaYVJreFl5WGwyR2tERXlPWFBiVFVHeXhf?oc=5",
-          "source": "Kleine Zeitung",
+          "title": "Koralmbahn verbindet Wirtschaftsräume - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LM3ZKZm04RjhUT2hxMGNDOGEzbHhDYlY3UXEwQ29TVjh6OG5mQ2xIVzZTYm1GbjdmZkFJX0M4R3VjV2FveEJlTnVLUlBjTjROMjFiUA?oc=5",
+          "source": "steiermark.ORF.at",
+          "date": "12. Dec 2026"
+        },
+        {
+          "title": "Starke Geste in Graz: 1.800 Euro für die steirische Kinderkrebshilfe gesammelt - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1B5VXNYV3VocFp3bHc2Y3JWTHV1OWtiYm9WWmlQLTRySVlLZE9sY2s4ZlZFZHZ4d04wYVNmeVNpSVVoSGpxWWJyWVpTS1FyX1hDVElSS0JPVUxxbUkxbzhVQm1LeGl0R1dSNWVVeGV5ZlJLb18xYldvMjBIaTBnRl82SlZNOXRiZnBFRUJQOUtMQVZFRS1tajlyYjVqdDdDWk9jSEhocjc3aUhsdUE?oc=5",
+          "source": "MeinBezirk.at",
           "date": "16. Dec 2026"
         }
       ]
@@ -62,7 +62,7 @@
       "label": "Tourismus",
       "icon": "🏔️",
       "color": "#003399",
-      "summary": "Die Koralmbahn entwickelt sich als bedeutender Katalysator für den steirischen Tourismus, insbesondere für den Kongress- und Geschäftstourismus zwischen der Steiermark und Kärnten, während regionale Tourismusverbände wie Murau von steigenden Nächtigungszahlen profitieren. Parallel dazu setzt die Steiermark auf kulinarische und kulturelle Angebote wie das Genuss-Event „HochGenuss\" 2027 und Musikförderung, um ihre Tourismusattraktivität zu stärken und neue Zielgruppen anzusprechen.",
+      "summary": "Die Steiermark setzt auf infrastrukturelle Verbesserungen wie die Koralmbahn zur Steigerung des Kongresstourismus und arbeitet an neuen Vermarktungsstrategien, die Genuss- und Musikkultur sowie regionale Kooperationen mit Kärnten in den Fokus rücken. Trotz positiver Nächtigungsentwicklungen in einzelnen Regionen wie Murau wird die Tourismusfinanzierung durch Diskussionen zur Nächtigungsabgabe geprägt und die langfristige Rentabilität neuer Infrastrukturen hinterfragt.",
       "items": [
         {
           "title": "Koralmbahn schiebt Kongresstourismus an - steiermark.ORF.at",
@@ -71,10 +71,10 @@
           "date": "17. Dec 2026"
         },
         {
-          "title": "Paul Pizzera und Antenne Steiermark suchen den nächsten Musikstar - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFdLamdNLXNVTGF3c3BJbjJlV0xjbHZyOE1ISEcyTzRZVWNaelpEMFRYQ05pRlQxcElPTVFscWhva0FwTFRVakQ4V19iS3RjX3dTVFBHekpVNVpXNTJhcFVLU1Z5TkhEYXI0bWg1Yldwa2pWbGttYVpOLXkwa21uVEs1a2x3RkFpanNHSU9nNU9kODFDR0Q1bTcxRWtUemxHSER2TnItOHoxUQ?oc=5",
+          "title": "Nächtigungsabgabe: Steiermark verhandelt im Jänner weiter - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2tKMUppWk5QbjZTR1BfMXZGWVdzUU5fOEpPMGl5bzRlNmhaN3hqRWYxdmFkbEJNRnRlbUNkTVplLXF1SmdremFQNjN0TFNBeXFZMmp0LXRGVDNQU3Y5dG95UFNuSzBRcDRxQnJyX282akdEQWdDRE5NczBuYWRjRDllWFVhV0kyYlhRLUpYRE9BcnZtc3EwdlhoTFlsYU1GSUlpbF9QYw?oc=5",
           "source": "5 Minuten",
-          "date": "15. Dec 2026"
+          "date": "17. Dec 2026"
         },
         {
           "title": "„HochGenuss“ 2027: Als Genuss-Juror dabei sein und steirische Schmankerl verkosten - MeinBezirk.at",
@@ -89,10 +89,10 @@
           "date": "16. Dec 2026"
         },
         {
-          "title": "Die Koralmbahn als Tourismus-Turbo für Steiermark und Kärnten - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1hKZWRIeUVLVmZoNUZ2UzVKeXdWRURVbllUemFEc1B5WWY1MWxqTlE1Qk1xSHF6TTNSLUpDVWFZUFcwOFpmN1VvWlU1YUwySkExNVdHeEd1dmF2cUlSdkhsRWQ4a1QtdmM1bTE4dUhZT0plb2s0T0c2VFhrVWNlMXNmbmI4YmFGOHRmX1ZiRGFHaldqUXViRURxWkd1eWZ5LVB5NE9yWm0yTmhMT0E?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "10. Dec 2026"
+          "title": "Paul Pizzera und Antenne Steiermark suchen den nächsten Musikstar - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFdLamdNLXNVTGF3c3BJbjJlV0xjbHZyOE1ISEcyTzRZVWNaelpEMFRYQ05pRlQxcElPTVFscWhva0FwTFRVakQ4V19iS3RjX3dTVFBHekpVNVpXNTJhcFVLU1Z5TkhEYXI0bWg1Yldwa2pWbGttYVpOLXkwa21uVEs1a2x3RkFpanNHSU9nNU9kODFDR0Q1bTcxRWtUemxHSER2TnItOHoxUQ?oc=5",
+          "source": "5 Minuten",
+          "date": "15. Dec 2026"
         },
         {
           "title": "Koralmbahn nach einem Jahr: Was blieb von der Euphorie? - Kleine Zeitung",
@@ -101,10 +101,10 @@
           "date": "13. Dec 2026"
         },
         {
-          "title": "Ein Jahr Koralmbahn: Ein Wirtschaftsraum wächst zusammen - wko.at",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tbXNQUmxteXB0a3gxLXpXUGthSXJzQVpVS3Q4dzJKbWluMXR4YWRkNmtyRzBRZWQxbkhpbTdsNHBPS2ZnZHpTa0NvS3R6U0tiM0N5T2VHNjNmU3FvUGM3N0pmdS1TY1ZDa3AtRUhJR3B1UGc?oc=5",
-          "source": "wko.at",
-          "date": "11. Dec 2026"
+          "title": "Südsteiermark: Das Geschäft mit der Winterruhe zwischen Weinbergen - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDlmM2xsLS1RcDk2bU5uRzBwRVAxRF9HVTZXZzBIQ0JjdjZZTE5ZM1hjV0ZtMmRQZnMzRnloYzI0RXEyaEpHV1c4ZFJtWDBGMjk3X2R0anBWM1h4TExqYktaNE9SbUVwQ1lrMzU0eGpBUG1uZjFWWGNKV2JDVkRMWDJGS05PazhBeXdPdjlhcWE2ZlZOaTJGcUJqU3NYS0dwMm9HRGZNam1xZGJLMEtmT2xyaw?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "15. Dec 2026"
         },
         {
           "title": "Tourismusverband Murau freut sich über Plus bei Nächtigungen - Kleine Zeitung",
@@ -118,8 +118,14 @@
       "label": "Wissenschaft & Forschung",
       "icon": "🔬",
       "color": "#c8102e",
-      "summary": "Die Steiermark zeigt sich als innovativer Forschungsstandort mit Schwerpunkten auf KI-Sicherheit, wie die TU Graz mit Warnungen vor autonomen KI-Würmern demonstriert, sowie auf nachhaltige Energielösungen und medizinische Technologien, exemplarisch durch ein Grazer Start-up mit einer revolutionären Diagnose-Stuhl-Technologie. Gleichzeitig verzeichnen steirische Hochschulen wie die FH JOANNEUM wachsendes Studierendeninteresse und zeigen gesellschaftliches Engagement durch Initiativen wie die Spendensammlung für die Kinderkrebshilfe.",
+      "summary": "Die Steiermark investiert verstärkt in Künstliche Intelligenz und innovative Technologien, wie die Vergabe von 2,6 Millionen Euro für KI-Projekte im Gesundheitswesen sowie Forschungswarnungen der TU Graz vor autonomen KI-Risiken zeigen. Parallel entstehen an steirischen Hochschulen und in Start-ups zukunftsweisende Lösungen, von mathematischen Energiewende-Ansätzen bis zu revolutionären Medizintechnologien wie dem diagnostischen Stuhl aus Graz.",
       "items": [
+        {
+          "title": "Zukunftsfonds Steiermark: Land vergibt 2,6 Millionen für KI-Projekte im Gesundheitswesen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWg3T3FXbTVfS0Nnd3FOMHBETTN0ZVdGNWk3NlFxZTVmZ09zUWkzSm5aNDdUTnFRaTBnbW1XeUlmVTVuZjl1MVNQUEFRaGNUb1VrQmVuU0huSzJwSVlKX1dRdlJYZ1JISE1xNmdfaWY4SHc0Z3RQdjl0SE01UTFfUnItd3hjUzRDNmctN3dsWmFPYUN4N3VHdXlGX000SVowRExGSEhLWUdGTnF4RzYxWmhCV3l4ZkluazdaY1pB?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "17. Dec 2026"
+        },
         {
           "title": "Akvan: TU Graz warnt vor Gefahren durch autonome KI-Würmer - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkdwNm96em5ZaElodk9UR25xUWRGVEt5ZUZ3RUpZZTlQblZSSjlpYlpYNXEzOS1rY0s2eGpIV05zYncyWVZTd2k1eFVlcVV2TVZSUU1sZ3d5STZzZXZnUTdGVmRyVkk1N016UmxHdmJsRVNSTjN1MjhOMk0wVi1DeTEwUVBMSUlzX0VLUzd1T01HM091UTVoOU9tOXBYM2RiSlJGNGtGMjFkZw?oc=5",
@@ -151,7 +157,7 @@
           "date": "11. Dec 2026"
         },
         {
-          "title": "proHolz Steiermark sammelte 1.800 Euro für die Steirische Kinderkrebshilfe - Welt Stimme",
+          "title": "proHolz Steiermark sammelte bei „ChariTREE“ in Graz 1.800 Euro für die Steirische Kinderkrebshilfe - Welt Stimme",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcVBxeHVPTW93MFp6b3NQb0JORERqQlB1Y29LNHRtWmthdXhoQ1QtYTJNeGs2dTdXQWt5cFJYV1RIcFhSMTIwUGNtQ2haTlhZU0tCUjRkVHlWZjdMWWpTT1R2Z3AtaHQxU0lLM3hSLVRoVXBocVJJdnpWdmZHQmw2ckY5MHhadGJkWExpTmtuMWlqbkd4YXhuSHMycTltSDFGS1pJTjdMSWhjelNzc2dRUkszY1hOaDlDS1Bj?oc=5",
           "source": "Welt Stimme",
           "date": "16. Dec 2026"
@@ -162,13 +168,19 @@
       "label": "Förderungen & EU-Programme",
       "icon": "💶",
       "color": "#5a5a5a",
-      "summary": "Die Steiermark erhält 20 Millionen Euro Förderung für die Stärkung der Autozuliefererindustrie, wie SPÖ-Politiker Moitzi bekannt gab. Diese Mittel sollen zur Modernisierung und Wettbewerbsfähigkeit der regionalen Zulieferbetriebe in einem transformierenden Automobilsektor beitragen.",
+      "summary": "Das Land Steiermark stellt 2,6 Millionen Euro aus dem Zukunftsfonds für Künstliche-Intelligenz-Projekte im Gesundheitssektor bereit. Die Nachricht über die Personalveränderung bei der Telekom Austria ist nicht förderungsrelevant und bleibt daher unberücksichtigt.",
       "items": [
         {
-          "title": "Moitzi (SPÖ): 20 Millionen Euro für steirische Autozulieferer - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGt0djFIbVNucUV0X1BTU3pTb2ZUNllHbDAyaE1JX05TTUpMTWhPcTg5eDZDVE1JejdYczF2VC1HbmtkQ0xSUFlVTW5NemdGV3lWQXlUV2xrWkwzckVrMXFSZEtSc1pjdmVFQzQ1WXp2Y1NiNW0xQ0hyT0tfaHlrSnhjQ1dYVGRldlBQbFYzX3VYc2JxeW04UWRDSXZzNTJ4Q2NNb1Jld1lsZw?oc=5",
-          "source": "austria.com",
-          "date": "10. Dec 2026"
+          "title": "Zukunftsfonds Steiermark: Land vergibt 2,6 Millionen für KI-Projekte im Gesundheitswesen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWg3T3FXbTVfS0Nnd3FOMHBETTN0ZVdGNWk3NlFxZTVmZ09zUWkzSm5aNDdUTnFRaTBnbW1XeUlmVTVuZjl1MVNQUEFRaGNUb1VrQmVuU0huSzJwSVlKX1dRdlJYZ1JISE1xNmdfaWY4SHc0Z3RQdjl0SE01UTFfUnItd3hjUzRDNmctN3dsWmFPYUN4N3VHdXlGX000SVowRExGSEhLWUdGTnF4RzYxWmhCV3l4ZkluazdaY1pB?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "17. Dec 2026"
+        },
+        {
+          "title": "Henrietta Egerth wird neue Vizechefin bei der Telekom Austria - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSXFvUW9aaldrYUF5WXBtMEhOQ0FXelc4bW54ZFY5VUNodjJrVXRpS1loeVhReTkxd1NZVTU1d0JJa1FsZUpGTUZ6Z091MHQ0eHVReWR1REV3SmFIWTNVTWU2aVB6bnBiWkJzOHpDY3dCNzNEQ3VyaTB3YTk4QnJqaERaOEZ4OENGQkxsMmF2STRuVThQbGlsSFFNZXF4YVB5SWR0VkZHa3hNQWc?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "14. Dec 2026"
         }
       ]
     },
@@ -176,8 +188,14 @@
       "label": "Innovation & Digitalisierung",
       "icon": "💡",
       "color": "#7b4f12",
-      "summary": "Die Zahl der KI-Unternehmen in Österreich wird bis 2026 auf 346 anwachsen und signalisiert ein starkes Wachstum im Innovationssektor. Dieses Wachstum bietet der Steiermark als etabliertem Technologie- und Wirtschaftsstandort erhebliche Chancen, ihre Position in den Bereichen Digitalisierung und zukunftsweisende Technologien weiter auszubauen.",
+      "summary": "Die Steiermark investiert gezielt 2,6 Millionen Euro in KI-Projekte im Gesundheitswesen, während Österreich insgesamt ein starkes Wachstum in der KI-Branche mit 346 Unternehmen bis 2026 verzeichnet. Diese Entwicklungen zeigen die zunehmende Bedeutung künstlicher Intelligenz als Schlüsseltechnologie für Innovation und wirtschaftliche Wertschöpfung in der Region.",
       "items": [
+        {
+          "title": "Zukunftsfonds Steiermark: Land vergibt 2,6 Millionen für KI-Projekte im Gesundheitswesen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWg3T3FXbTVfS0Nnd3FOMHBETTN0ZVdGNWk3NlFxZTVmZ09zUWkzSm5aNDdUTnFRaTBnbW1XeUlmVTVuZjl1MVNQUEFRaGNUb1VrQmVuU0huSzJwSVlKX1dRdlJYZ1JISE1xNmdfaWY4SHc0Z3RQdjl0SE01UTFfUnItd3hjUzRDNmctN3dsWmFPYUN4N3VHdXlGX000SVowRExGSEhLWUdGTnF4RzYxWmhCV3l4ZkluazdaY1pB?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "17. Dec 2026"
+        },
         {
           "title": "KI-Firmen in Österreich: 346 Unternehmen im Jahr 2026 - Kleine Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUERCQndPeVhaakd1Q2h2SV9WQzZldXZDdXUyQ0p0YTd5VnhSRW5Bd1liSG9EYlBSNTJsLW1IMXQ5T0tWWExPcTBidUl1MHBTUVoyS0ZnQi1HSUdwamx1MGpHaTlNVHR4NUdXamNKLUJlaU1vcVU4Ni1MRFFfanBQWXJ2SU90dFZyX3BlRmItVUJHUVZUeGV4VkFYcXR0VjRYV0RNc2YyZXFJa0VtaHc?oc=5",
