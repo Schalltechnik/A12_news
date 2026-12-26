@@ -1,18 +1,18 @@
 {
-  "generated": "25. December 2026, 09:28 UTC",
+  "generated": "26. December 2026, 09:01 UTC",
   "ai_provider": "Claude Haiku 4.5",
   "categories": {
     "wirtschaft": {
       "label": "Wirtschaft & Standort",
       "icon": "💼",
       "color": "#1a5c38",
-      "summary": "Die steirische Wirtschaft zeigt gemischte Signale mit bedeutenden Großinvestitionen wie der Schmiedepresse bei Breitenfeld und Siemens Mobility-Aufträgen, während gleichzeitig der Arbeitsmarkt durch die Sicherung von 15.700 Arbeitsplätzen bei Voestalpine stabilisiert wird. Allerdings kämpfen kleinere Betriebe, insbesondere im Murtal, mit sinkenden Investitionen und Umsatzrückgängen, während die Grüne Wirtschaft verstärkt auf nachhaltige Branchen wie die Gastronomie setzt.",
+      "summary": "Die Steiermark verzeichnet gemischte wirtschaftliche Signale mit einerseits bedeutenden Großinvestitionen wie der Siemens-Lokbestellung und modernen Produktionsanlagen bei Breitenfeld sowie der Sicherung von über 15.700 Arbeitsplätzen bei Voestalpine, andererseits aber auch Herausforderungen in einzelnen Regionen wie dem Murtal mit sinkenden Investitionen und Umsätzen. Während die Obersteiermark Ost und die grüne Wirtschaft an Strukturwandel und Transformation arbeiten, bleibt die Schaffung zukunftsfähiger Arbeitsplätze und die Stabilisierung von Betrieben zentrale Aufgaben für die wirtschaftliche Entwicklung bis 2050.",
       "items": [
         {
-          "title": "Grüne Wirtschaft on Tour: Gastronomie im Fokus - MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFcybF9VQTNTSDNoR1NOQUJIYmtjcXY3OWNRc3MtVXY0WFVXVGNfXzcxMkV2Sk9xaE1ET0pJcUZuRHBkVkx2RGFWMGJnTUk1aWtjYTRVRW4xSS1EN2dKY25JaUtyZ2ZZUkllWnpoRzFhOTEzdnFvTlQ3Zm5tMHU5bXAyZy1qUy1jMVVfNg?oc=5",
+          "title": "Zukunft der Steiermark: Wie die Obersteiermark Ost bis 2050 den Strukturwandel meistern will - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTQ5c1JoWmdhY1hMX2FjeVdXT0JUZ1dyRDl4MnJ3YllkdDlpa1plNDl3WWhUZ1kybmVfNjNCTThnTU9jMXBvMHBZUjlBdHlNRHl3b0ZFTHo3WFU2SU5Uc3k4YklXVDYwQ2R0eXhrTWNQeEYtMks0UVhPRmx3SGFiMVBjcm5NZldJaURXV0J0RnVQUG5mZ1QyTWEzekU2TDgtNzdXS2psQTVzMk9WSWZvRUhZNlZYNGFUMThpQ1pfS1I?oc=5",
           "source": "MeinBezirk.at",
-          "date": "21. Dec 2026"
+          "date": "26. Dec 2026"
         },
         {
           "title": "Siemens Mobility: ELL bestellt bis zu 60 Vectron-Loks - Kleine Zeitung",
@@ -21,9 +21,15 @@
           "date": "23. Dec 2026"
         },
         {
-          "title": "Große Investition: Neue Schmiedepresse von Breitenfeld ist im Probebetrieb - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkwxSVN6SzdkUG9lOEZnTW13bmhHT1NJcXVqMFNXMzE1OFp0aXBMai1sUVpqejJJZzNXcUo2RjJzamo4blRlYkNOWlNTMVp5b3MtZHNMRTB6Nm43QnFmeFR2RnV4TlE0ZVlsQ2VSdGJoNGtJTER0blpTVGM0aFd5YTlNYkhqckhZUDlDdzJFbzkzYkVHRmphT0dTbzM1T2tjWkVoWWZ5d0dlT1k?oc=5",
-          "source": "Kleine Zeitung",
+          "title": "\"MeinBezirk Wrapped\" - das war das Jahr 2026 in der Steiermark - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVU15NUI5MlZvYU9OTXNPcTkxLU1DTUNRd1ByRTJWNi1xcVFMSzJSVUU0aXNtUWNJZFl0cXJZRlJSRmJjNHduZ0wwSElCTUJ5bzJPT3gyUFdYUGpLekVsaklURGQtRlR2cG12QWI3NFROQzZXT01nMFFLQThEOWZuMUlUeTZ3ZFhoZVJtQS1pYnR1QjM4anhldDJodVdhV181M0FZUnJxT3RKWEFMZzBKR0UyQmQ?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "26. Dec 2026"
+        },
+        {
+          "title": "Grüne Wirtschaft on Tour: Gastronomie im Fokus - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFcybF9VQTNTSDNoR1NOQUJIYmtjcXY3OWNRc3MtVXY0WFVXVGNfXzcxMkV2Sk9xaE1ET0pJcUZuRHBkVkx2RGFWMGJnTUk1aWtjYTRVRW4xSS1EN2dKY25JaUtyZ2ZZUkllWnpoRzFhOTEzdnFvTlQ3Zm5tMHU5bXAyZy1qUy1jMVVfNg?oc=5",
+          "source": "MeinBezirk.at",
           "date": "21. Dec 2026"
         },
         {
@@ -45,10 +51,10 @@
           "date": "23. Dec 2026"
         },
         {
-          "title": "22-Jährige auf der A12 bei Mötz mit 189 km/h gestoppt - Welt Stimme",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMzdCUDJyUGpZYUN4aTlGMkV1R1lTSHVYVVV0ajlzNURJTnhJeVlpZHVLN2tRUzRxSmUyYXREYno4YW5nYXhHZ1k5VXJZZUszalZDbWd1d3QzaG1vRnk3cGxBdHZ6bFNSZHpxXzJZT0lZdFBpUzM4cW1maE41OEF1N1pZaUpvUmNsSklOLUp5NTdJVC15bVFhNVl3?oc=5",
-          "source": "Welt Stimme",
-          "date": "20. Dec 2026"
+          "title": "Große Investition: Neue Schmiedepresse von Breitenfeld ist im Probebetrieb - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkwxSVN6SzdkUG9lOEZnTW13bmhHT1NJcXVqMFNXMzE1OFp0aXBMai1sUVpqejJJZzNXcUo2RjJzamo4blRlYkNOWlNTMVp5b3MtZHNMRTB6Nm43QnFmeFR2RnV4TlE0ZVlsQ2VSdGJoNGtJTER0blpTVGM0aFd5YTlNYkhqckhZUDlDdzJFbzkzYkVHRmphT0dTbzM1T2tjWkVoWWZ5d0dlT1k?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "21. Dec 2026"
         }
       ]
     },
@@ -56,8 +62,14 @@
       "label": "Tourismus",
       "icon": "🏔️",
       "color": "#003399",
-      "summary": "Der steirische Tourismus verzeichnet derzeit einen positiven Aufschwung mit erfolgreichen Wintersaisonstarts und Rekordnächtigungen insbesondere in Graz, während gleichzeitig regionale Tourismusangebote wie Urlaub am Bauernhof durch verbesserte Qualitätsstandards an Attraktivität gewinnen. Die Tourismusbranche wird dabei zunehmend als Instrument zur Kompensation von Budgetkürzungen in anderen Bereichen herangezogen und soll eine stärkere Rolle in der regionalen Wirtschaftsförderung spielen.",
+      "summary": "Die Steiermark verzeichnet mit 2,28 Millionen Nächtigungen in der Erlebnisregion Graz im Tourismusjahr 2026 starke Zahlen und einen gelungenen Start in die Wintertourismusseason. Allerdings erfordert die zunehmende Beliebtheit von Wintersportaktivitäten verstärkte Sicherheitsmaßnahmen, insbesondere zum Schutz von Kindern vor Unfallrisiken.",
       "items": [
+        {
+          "title": "Erlebnisregion Graz meldet 2,28 Millionen Nächtigungen im Tourismusjahr 2026 - Aviation.Direct",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdl9ZanNKQ2JuTUxKekFVVF9vZ1lYUlp0cHFFMXFvckE3dFVzbWN3dGdGMkhOOGN4dDZtMHNDeWYwSDRjckVLbUFVa1ZuYnpEazFCRUtHQkJ4T3BOX09BZkxYR2ZULU1RbXJadmxpV1RhdGxDWEtvNXZnOUs1eUdIdV9WdGpkMFotREpLbVMycnF6LVdmWUo4Z25BdVFva2hIaUE?oc=5",
+          "source": "Aviation.Direct",
+          "date": "24. Dec 2026"
+        },
         {
           "title": "Start in den Wintertourismus geglückt - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HbWRjMWhBeW5MNVVETVNVZy15Vno3UWx5MF9Ic1c3YkxjUldSSG54bkZJdUZWWllmMTlvQm1aWVlfc1NjcTlmVjdBRTFrZXhyWHRnNw?oc=5",
@@ -65,46 +77,10 @@
           "date": "24. Dec 2026"
         },
         {
-          "title": "Tourismus Graz im Aufschwung - Leibnitz Aktuell",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01eDRaQjJlMXM1UkduT0JGZFhMTHFnRXR3Zkl1dEd4U0RmWUtWNEp6bXVwZzRfZjNRTm5sZEtQbVM5dFZtd0oyWjRhR1dOcWFJYi1CY3ZXN0l0bnRHMmJ6V0g3RER5OHpjWDFnUXFkRFNpQQ?oc=5",
-          "source": "Leibnitz Aktuell",
-          "date": "24. Dec 2026"
-        },
-        {
-          "title": "Stürmischer Südföhn trifft Steiermark: Hier wird es besonders windig - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0NJb0pwaVg5My05SEZ5bXBsWkRROEpwbWNjdVl2UHVycVJnUUlaX3U0cE04ZmhJZFkzQ2JfcFE1ZzRvazZaZkoxSkxNWWY0dnpHWkNYN2NmZUpiRUlwX1lTR1lnQkFhUkFSb2gxUWc1My1Wck94NWl1ZzQtLW00SkRmcE9LRmhwc3NvTHotWHlkNFFiWnVwdHdPTk5WZE9BNVhPdGJJdWRFU2dORGNXQm8xUS16NzA?oc=5",
-          "source": "5 Minuten",
-          "date": "20. Dec 2026"
-        },
-        {
-          "title": "Die christlichen Weihnachtsbotschaften - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hbXdDYk5sdUozN2c3emcxcHo1TFBtalU2a2JCQkVRWGlCRk1GVm5iWWw4dVdQQTIwa3kwNlpJUkl1WlJwb0RSZ1U5LVRrei1vWUZEOQ?oc=5",
+          "title": "Hohes Unfallrisiko für Kinder beim Wintersport - steiermark.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CaVJUUkxlXzRHU2pGN21idzg1b0pFQ0VEcDd6M19XRUt2NXRZWXlTYV9wbEd2Y21YZ3pmZndlaW53U25ycndrMFBGMmI3ZEtCZUtJTw?oc=5",
           "source": "steiermark.ORF.at",
-          "date": "24. Dec 2026"
-        },
-        {
-          "title": "Graz ist gefragter denn je: Tourismus knackt gleich zwei Rekorde - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUk1DOEFFNU5uOVhLS3ZONm9IR2JhNUZJeUxDZ2lhN2ZUTS1IN1c5eGVCWmF2Z2E2WEZvVExLN01VanN1bFFnUzU3MEs1enZrcDBQQ1RMeTJYand4VmVnaHhybkJneWVVM1BqRGgzVUJ4dy13UE9FVWlSOTJwOThVV052OWhLb01OYnlmOFhJTVRTRUszRWNIcmtGRkNmMm9LQ3Rod2ZR?oc=5",
-          "source": "5 Minuten",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Kahr kürzt bei Events, jetzt soll laut KPÖ Tourismus einspringen - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVJkRmV4Z2dORXpwOUNnMXdOd2JnVDZfVDdSenhhOWRTWkF1Z1BuTlJJbUFmZ3hFZ0lVdWhUazNTWFFKeXlDdHlFMno2Y2xRVFh5OWdWdnptaERsdkpXM0Ztdm1KQ05rUjVNTnNGRk5CTWNDUUVEU01BU1hNOVdXcmt3WFZ6NXB6MTVLOGpaMmdoNkNsUDN0QnN0ZndrTWprV3QzZmpiNkkxbFNWUEJzRg?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Erstmals fünf Blumen für Urlaub am Bauernhof im Bezirk Murau - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEtBeDhod3JYdWs4QVl1ZmZuNGlycFF5TC1ieldManN6LVhienBQMFZHaXk5cE44dnYxbk9OZTNqSGFncXZuMlNoc3RnU2RLZkl2eFpONDZKTkxSNVVXVW15bEw0Y3lZd0R6b0VVMnB4QU5SRzZWZDJMWWpuaHFTYURPTGREU2owMllfSjRtVE9idHljNThDaWVfN0ZxOFhVNExQdTh2YnFkSGc1?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "Weihnachtsurlaub: Wohin fahren die Steirer auf Urlaub? - ORF ON",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGlRZ0ZBNVBEUnFqZ2lKQTZ3VkM2OW1MU29zSEU1RG11OHVsNjZ6QVVEUThaSUFhMF9EaEVfcWd4OHNleGVmYTNoYU52NWFyRG1BMGkzVnkyRmRZQ0NvLTdnZEx6czBTX0RxUENiM3d1VXJFVEtPZHc3RjhUN1dadkFfY1dRd3ZVXzRPanBnSDhXNzV6MXM1Q0dOLWJsbXowNHZ2OVdWdkQzTjFFZHpfNVJFTk51MTg4ektDVGJLQUd5Zw?oc=5",
-          "source": "ORF ON",
-          "date": "19. Dec 2026"
+          "date": "26. Dec 2026"
         }
       ]
     },
@@ -112,14 +88,8 @@
       "label": "Wissenschaft & Forschung",
       "icon": "🔬",
       "color": "#c8102e",
-      "summary": "Die Steiermark investiert in innovative Forschungsprojekte wie eine neue Omega-3-Nanoemulsion an der Medizinischen Universität Graz und hochmoderne Mikroskope an der TU Graz für acht Millionen Euro zur Herstellung von 3D-Nanostrukturen, während gleichzeitig Krisenvorsorge getestet und Sicherheitsrisiken wie KI-Würmer erforscht werden. Die Universitäten der Region bauen ihre Forschungskapazitäten durch neue Professuren in Bereichen wie Holzbau, Human Resources und Betriebswirtschaftslehre aus und fördern damit die wissenschaftliche Exzellenz und Innovation in der Steiermark.",
+      "summary": "Die steirische Wissenschaftspolitik setzt auf Dialog mit Skeptikern, während gleichzeitig sportwissenschaftliche Exzellenz durch Preisverleihungen gefördert wird. Die FH JOANNEUM trägt mit einem Symposium zur Zukunftsdiskussion des Journalismus bei und stärkt damit den Forschungs- und Innovationsstandort Steiermark.",
       "items": [
-        {
-          "title": "Graz testet neuen Ansatz für Krisenvorsorge - steiermark.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02dmZ5cWNSUE8zZFlWWFNsRVIyRkZDb1hUbnFWeE8wMkgyN0o2dWhwRnlkV1pvQlJRa3BQcTlNV0I0TE4tX2NILU5DRlF2ZzdkVnFyTQ?oc=5",
-          "source": "steiermark.ORF.at",
-          "date": "18. Dec 2026"
-        },
         {
           "title": "Polaschek: Auch Skeptiker „ernst nehmen“ - steiermark.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQWWFsSUhnYUhlY1NIeXhEbFVncUVaV1RkXzBmQW1JUXNsZDY2NlBveVRmTjRIVm1qNFNTVGlXMWlUdFoyMDk5S2ZialhkbWpLX29KMA?oc=5",
@@ -133,34 +103,10 @@
           "date": "23. Dec 2026"
         },
         {
-          "title": "Omega-3-Nanoemulsion - Medizinische Universität Graz",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWR3ZXVvbXMtSm9TRzBsN1RiaFFjbTRDb3NaZUpsUThkc3Rva0trZ05IYk1UeWpMUmpuOHR0ZU5OdTgwR2w2a3llM3U3SmNoUmNnR0oyak5EWTJ4RjFqeC1RSWs3dlhYYTNpR2huS3NZZWpQakpFVllxSXNrNlhGVXgzcU0xcGZ4U3ZIYURKRUY0NlRPd2NNNk53?oc=5",
-          "source": "Medizinische Universität Graz",
-          "date": "18. Dec 2026"
-        },
-        {
-          "title": "Professur für Betriebswirtschaftslehre und Human Resources (m/w/d) - www.academics.de",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTFCcGhjUHpZSE5VdUJQenk2eTVqelc4dG91enBMLVZ2ak5xTE1TN1R6STBTX0kyTXlnQ2pxdkJsdF80MDZXV0VTam95dTlKa3ZpTll6bFpZUTMyRWlHOVZiNUlma19MdkUwd1Y3VWYxODZUUDFSeEtwdUl0S0d6SndzSVlSWDlnT0p0ZDQ0anBSc21iWm5tXzU0dWFJa0dLU0c5N25QZVVpZUo4Zkp4ZGw0cmVCem0xYXJleVJOdXhiYnI1X2lJSGNHajU?oc=5",
-          "source": "www.academics.de",
-          "date": "24. Dec 2026"
-        },
-        {
-          "title": "TU Graz schreibt Professur für Architektur und Holzbau aus - holzbau austria",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmUxSEtURkFoOFdBcUNPeDE2d1JLTm1GSkZ4UEdLSThIUGNFNWM4Ynh4TzlTd3FtMHE1WHVsV3VyeTJUb2tfRXMxekFvTVlvNkR2bVlKR3RYVHNNZmxFRm5vSHd3cDVCTk9FNV81aTJQR0E1dm44TnpCT1NaOWtmaWczNFVJN2dpQzlFb25lc1l3b21RX2FlRVQ3NVdQNnNJNVRnZ3ZkNzh2cTA?oc=5",
-          "source": "holzbau austria",
-          "date": "22. Dec 2026"
-        },
-        {
-          "title": "TU Graz: Neue Mikroskope für acht Millionen Euro bauen auch 3D-Nanostrukturen - 3D-grenzenlos",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtGY1I3S1RUbWtDajBXZG9CcmVfc0lDWUtsUVZtMHR3MDVZeTFLNmFIMXZJZUF4VjNPZUYyMklvOUgxU1VSdElvNHNqYVJYZEhtTGRUNDdJT2pHZkI3S2lWVThKZ2M0c1BvSmQ0NEFxX05sWkViWVAtV2VSY2g4TFhWbDJLdlpYbVRsNTdqaVRtajliRzRXdnZkdFJLOGtyU3lhNlVfVQ?oc=5",
-          "source": "3D-grenzenlos",
-          "date": "24. Dec 2026"
-        },
-        {
-          "title": "TU Graz warnt vor KI-Wurm: Er hat keinen Ausschalter - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1ZBVzdGcFVFNU5xTlExTkJZMmxhN3JGWU0xeGJkbU0zSTRXWlY2Q0p4cjNWdkIzR3ljTV9LM2VTcUZmWFE1Y25RbHh3WXMwUmxjWDNvdlh2NEF2Yk9OZnBwS2N1Ynl5UlZjTVhJajFOTEIzcGpLTzBzWEZXczRGRjd6TFlZOTIwNHJJelJoTEl6UzlsUHRpYV9oS3F0QQ?oc=5",
-          "source": "5 Minuten",
-          "date": "19. Dec 2026"
+          "title": "Journalismus quo vadis: Symposium an der FH JOANNEUM - austria.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONEpNM2FIcVRTRHNIWXA0cUJsU2VOU2RBM2NjNnNPYzI1d0RoZk9YRm5NY0FQM0xxM0doVHYycE1MZ05aNjctOVExNDN3MnpoT1U0SmhkODhZcTB6TVBLTmRiS0lLamM3QzlEOWJiRFlBODk4ZXdSQ0RFZ0FOLXRYMHREbVQxcUlFVUhITWF3NWNmWlpUVDhVOW9JcUdNQQ?oc=5",
+          "source": "austria.com",
+          "date": "21. Dec 2026"
         }
       ]
     },
@@ -168,7 +114,7 @@
       "label": "Förderungen & EU-Programme",
       "icon": "💶",
       "color": "#5a5a5a",
-      "summary": "Die Förderung für Top-Events in der Steiermark im Jahr 2027 ist gefährdet und könnte ausfallen, da die bisherige Unterstützungsstruktur nicht mehr aufrechterhalten werden kann. Dies stellt eine erhebliche Unsicherheit für die Planung und Durchführung von bedeutenden Veranstaltungen in der Region dar.",
+      "summary": "Die Förderung für Top-Events in der Steiermark im Jahr 2027 ist gefährdet und könnte wegfallen, da die bisherige Unterstützungsstruktur nicht mehr aufrechterhalten werden kann. Dies stellt eine erhebliche Herausforderung für die Veranstaltungswirtschaft dar, die sich auf verlässliche Förderungen für hochwertige Events verlassen hat.",
       "items": [
         {
           "title": "„Geht nicht mehr“: Unterstützung für Top-Events 2027 wackelt - Kleine Zeitung",
@@ -182,15 +128,8 @@
       "label": "Innovation & Digitalisierung",
       "icon": "💡",
       "color": "#7b4f12",
-      "summary": "Die TU Graz warnt vor einem neuen KI-Wurm, der sich selbstständig vermehrt und nicht einfach abgeschaltet werden kann, was erhebliche Sicherheitsrisiken für digitale Systeme darstellt. Diese Entwicklung unterstreicht die wachsende Notwendigkeit, robuste Sicherheitsmechanismen in der künstlichen Intelligenz zu etablieren, um Risiken für die steirische und europäische Technologielandschaft zu minimieren.",
-      "items": [
-        {
-          "title": "TU Graz warnt vor KI-Wurm: Er hat keinen Ausschalter - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1ZBVzdGcFVFNU5xTlExTkJZMmxhN3JGWU0xeGJkbU0zSTRXWlY2Q0p4cjNWdkIzR3ljTV9LM2VTcUZmWFE1Y25RbHh3WXMwUmxjWDNvdlh2NEF2Yk9OZnBwS2N1Ynl5UlZjTVhJajFOTEIzcGpLTzBzWEZXczRGRjd6TFlZOTIwNHJJelJoTEl6UzlsUHRpYV9oS3F0QQ?oc=5",
-          "source": "5 Minuten",
-          "date": "19. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen der letzten 7 Tage gefunden.",
+      "items": []
     }
   }
 }
